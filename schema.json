@@ -133,6 +133,10 @@
           "type": "string"
         }
       ]
+    },
+    "videoUrl": {
+      "type": "string",
+      "format": "uri"
     }
   },
   "required": [
