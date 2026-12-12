@@ -325,7 +325,7 @@
     "instructions": [
       "Assume a comfortable stance with one foot slightly in front of the other.",
       "Begin by pushing off with the front leg, driving the opposite knee forward and as high as possible before landing. Attempt to cover as much distance to each side with each bound.",
-      "It may help to use a line on the ground to guage distance from side to side.",
+      "It may help to use a line on the ground to gauge distance from side to side.",
       "Repeat the sequence with the other leg."
     ],
     "category": "plyometrics",
@@ -1462,7 +1462,7 @@
     "instructions": [
       "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack just below shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
       "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
-      "Step away from the rack and step forward with your right leg and squat down through your hips, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: Do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. li>",
+      "Step away from the rack and step forward with your right leg and squat down through your hips, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: Do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint.",
       "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
       "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
     ],
@@ -2896,6 +2896,31 @@
     "videoUrl": "https://www.youtube.com/watch?v=DHlsHmlCVi8"
   },
   {
+    "name": "Burpees",
+    "force": null,
+    "level": "intermediate",
+    "mechanic": null,
+    "equipment": "body only",
+    "primaryMuscles": [
+      "quadriceps"
+    ],
+    "secondaryMuscles": [
+      "chest",
+      "shoulders",
+      "abdominals",
+      "hamstrings",
+      "calves"
+    ],
+    "instructions": [
+      "Start standing, then squat down and place your hands on the floor in front of you. Kick your feet back into a plank position and perform a push-up.",
+      "Jump your feet back up toward your hands, then explosively jump straight up with your arms overhead, landing softly to reset for the next rep.",
+      "Burpees combine a squat, plank, push-up, and jump into one continuous full-body movement. A 150 lb person will burn around 400 calories doing burpees for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Burpees"
+  },
+  {
     "name": "Butt-Ups",
     "force": "pull",
     "level": "beginner",
@@ -2986,7 +3011,7 @@
     "instructions": [
       "Adjust the weight to an appropriate amount and be seated, grasping the handles. Your upper arms should be about 45 degrees to the body, with your head and chest up. The elbows should be bent to about 90 degrees. This will be your starting position.",
       "Begin by extending through the elbow, pressing the handles together straight in front of you. Keep your shoulder blades retracted as you execute the movement.",
-      "After pausing at full extension, return to th starting position, keeping tension on the cables.",
+      "After pausing at full extension, return to the starting position, keeping tension on the cables.",
       "You can also execute this movement with your back off the pad, at an incline or decline, or alternate hands."
     ],
     "category": "strength",
@@ -4868,7 +4893,7 @@
       "traps"
     ],
     "instructions": [
-      "With the weight loaded, take a zurcher hold on the end of the implement. Place the bar in the crook of the elbow and hold onto your wrist. Try to keep the weight off of the forearms.",
+      "With the weight loaded, take a Zercher hold on the end of the implement. Place the bar in the crook of the elbow and hold onto your wrist. Try to keep the weight off of the forearms.",
       "Begin by lifting the weight from the ground. Keep a tight, upright posture as you being to walk, taking short, fast steps. Look up and away as you turn in a circle. Do not hold your breath during the event. Continue walking until you complete one or more complete turns."
     ],
     "category": "strongman",
@@ -5827,7 +5852,7 @@
     "instructions": [
       "Place two kettlebells behind your feet. Bend your knees and sit back to pick up the kettlebells.",
       "Swing the kettlebells between your legs forcefully and reverse the direction.",
-      "Drive through with your hips and lock the ketttlebells overhead in one uninterrupted motion."
+      "Drive through with your hips and lock the kettlebells overhead in one uninterrupted motion."
     ],
     "category": "strength",
     "images": [
@@ -6102,7 +6127,7 @@
     "instructions": [
       "Begin standing with a dumbbell in each hand with your feet shoulder width apart.",
       "Lower the weights to the floor by flexing at the hips and knees, pushing your hips back until the dumbbells reach the floor. This will be your starting position.",
-      "To initiate the movement, violently jump upward by extending the hips, knees, and ankles to acclerate the weights upward. Maintaining a neutral grip on the dumbbells, keep the arms straight until full extension is reached.",
+      "To initiate the movement, violently jump upward by extending the hips, knees, and ankles to accelerate the weights upward. Maintaining a neutral grip on the dumbbells, keep the arms straight until full extension is reached.",
       "After full extension, rebend the hips and knees to receive the weight in a squat position. Allow the arms to bend, guiding the dumbbells to your shoulders.",
       "Upon receiving the weight in the squat position, extend the hips and knees to finish in a standing position with the weights on your shoulders."
     ],
@@ -7207,6 +7232,30 @@
     ],
     "id": "Face_Pull",
     "videoUrl": "https://www.youtube.com/watch?v=IeOqdw9WI90"
+  },
+  {
+    "name": "Fan Bike",
+    "force": null,
+    "level": "beginner",
+    "mechanic": null,
+    "equipment": "machine",
+    "primaryMuscles": [
+      "quadriceps"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "calves",
+      "shoulders",
+      "chest"
+    ],
+    "instructions": [
+      "Sit on the fan bike and adjust the seat so your knees have a slight bend at full pedal extension. Grip the moving handles firmly.",
+      "Push and pull the handles with your arms while pedaling with your legs at the same time, driving the fan blade to generate air resistance. The harder and faster you work, the more resistance the fan provides.",
+      "Because resistance scales with effort, fan bikes are popular for high-intensity interval training. A 150 lb person can burn over 400 calories in 30 minutes of steady effort, more with intervals."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Fan_Bike"
   },
   {
     "name": "Farmer's Walk",
@@ -9659,7 +9708,7 @@
     "instructions": [
       "Lie face down on the floor, with your arms extended out to your side, palms pressed to the floor. This will be your starting position.",
       "To begin, flex one knee and bring that leg across the back of your body, attempting to touch it to the ground near the opposite hand.",
-      "Promptly return the leg to the starting postion, and quickly repeat with the other leg. Continue alternating for 10-20 repetitions."
+      "Promptly return the leg to the starting position, and quickly repeat with the other leg. Continue alternating for 10-20 repetitions."
     ],
     "category": "stretching",
     "images": [
@@ -9961,6 +10010,28 @@
     ],
     "id": "Jogging_Treadmill",
     "videoUrl": "https://www.youtube.com/watch?v=1yE03YotYA8"
+  },
+  {
+    "name": "Jumping Jacks",
+    "force": null,
+    "level": "beginner",
+    "mechanic": null,
+    "equipment": "body only",
+    "primaryMuscles": [
+      "quadriceps"
+    ],
+    "secondaryMuscles": [
+      "calves",
+      "shoulders"
+    ],
+    "instructions": [
+      "Stand upright with your feet together and arms at your sides. Jump your feet out to the sides while simultaneously raising your arms overhead.",
+      "Jump again to bring your feet back together and your arms back down to your sides, landing softly on the balls of your feet. Repeat at a steady, rhythmic pace.",
+      "Jumping jacks are a simple, equipment-free way to raise your heart rate. A 150 lb person will burn about 300 calories doing jumping jacks continuously for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Jumping_Jacks"
   },
   {
     "name": "Keg Load",
@@ -11067,7 +11138,7 @@
     ],
     "instructions": [
       "Lie on the floor with one kettlebell in place on your chest, holding it by the handle. Extend leg on working side over leg on non-working side.Your free arm can be extended out to your side for support.",
-      "Press the kettlebll into a locked out position.",
+      "Press the kettlebell into a locked out position.",
       "Lower the weight until the elbow touches the ground, keeping the kettlebell above the elbow. Repeat for the desired number of repetitions."
     ],
     "category": "strength",
@@ -11429,7 +11500,7 @@
     "instructions": [
       "This drill helps you accelerate as quickly as possible into a sprint from a dead stop. It helps to use a line to start from. Begin with two feet on the line. Place your left foot with the toe next to your right ankle. Place your right foot 4-6 inches behind the left.",
       "Place your right hand onto the line, and thing bring your nose close to your left knee.",
-      "Squat down as you lean foward, your head being lower than your hips and your weight loaded onto the left leg. This will be your starting position.",
+      "Squat down as you lean forward, your head being lower than your hips and your weight loaded onto the left leg. This will be your starting position.",
       "Take your left hand up so that it is parallel to the ground, pointing behind you, and explode out when ready."
     ],
     "category": "plyometrics",
@@ -11486,7 +11557,7 @@
       "You will need two boxes or benches spaced a few feet away from each other. Begin by standing on one box facing towards the other platform.",
       "To initiate the movement, gently drop down to the ground between your platforms, allowing the knees and hips to flex.",
       "Reverse the motion by exploding, extending through the hips, knees, and ankles to jump onto the other platform.",
-      "Land softly, asborbing the impact through the legs."
+      "Land softly, absorbing the impact through the legs."
     ],
     "category": "plyometrics",
     "images": [
@@ -13410,7 +13481,7 @@
     "instructions": [
       "Hold a kettlebell in one hand by the handle.",
       "Squat towards the floor, and then reverse the motion, extending the hips, knees, and finally the ankles, to raise the kettlebell overhead.",
-      "After fully extending the body, descend into a lunge position to receive the weights overhead, one leg forward and one leg back. Ensure you drive through with your hips and lock the ketttlebells overhead in one uninterrupted motion.",
+      "After fully extending the body, descend into a lunge position to receive the weights overhead, one leg forward and one leg back. Ensure you drive through with your hips and lock the kettlebells overhead in one uninterrupted motion.",
       "Return to a standing position, holding the weight overhead, and bring the feet together. Lower the weight to return to the starting position."
     ],
     "category": "strength",
@@ -14067,7 +14138,7 @@
       "triceps"
     ],
     "instructions": [
-      "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your parner should hold your tricep and wrist. This will be your starting position.",
+      "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your partner should hold your tricep and wrist. This will be your starting position.",
       "Attempt to pull your upper arm to your side as your partner prevents you from doing actually doing so.",
       "After 10-20 seconds, relax the arm and allow your partner to further stretch the lat by applying gentle pressure to the tricep. Hold for 10-20 seconds, and then switch sides."
     ],
@@ -14090,7 +14161,7 @@
     ],
     "secondaryMuscles": [],
     "instructions": [
-      "Hold a medine ball with both hands and stand with your feet at shoulder width. This will be your starting position.",
+      "Hold a medicine ball with both hands and stand with your feet at shoulder width. This will be your starting position.",
       "Initiate the countermovement by raising the ball above your head and fully extending your body.",
       "Reverse the motion, slamming the ball into the ground directly in front of you as hard as you can.",
       "Receive the ball with both hands on the bounce and repeat the movement."
@@ -14177,7 +14248,7 @@
       "lats"
     ],
     "instructions": [
-      "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your parner should hold your elbow and wrist. This will be your starting position.",
+      "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your partner should hold your elbow and wrist. This will be your starting position.",
       "Attempt to extend the arm straight into the air as your partner prevents you from doing actually doing so.",
       "After 10-20 seconds, relax the arm and allow your partner to further stretch the tricep by applying gentle pressure to the wrist. Hold for 10-20 seconds, and then switch sides."
     ],
@@ -15484,7 +15555,7 @@
       "hamstrings"
     ],
     "instructions": [
-      "You will need a box for this exerise.",
+      "You will need a box for this exercise.",
       "Begin facing the box standing 1-2 feet from its edge.",
       "By utilizing your hips, hop onto the box, landing on both legs. Ensure that you land with your legs bent and your feet flat.",
       "Immediately upon landing, fully extend through the entire body and swing your arms overhead to explode off of the box. Use your legs to absorb the impact of landing."
@@ -17693,6 +17764,29 @@
     "videoUrl": "https://www.youtube.com/watch?v=mU22P6R4vKo"
   },
   {
+    "name": "Shadow Boxing",
+    "force": null,
+    "level": "beginner",
+    "mechanic": null,
+    "equipment": "body only",
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "abdominals",
+      "calves"
+    ],
+    "instructions": [
+      "Stand in a boxing stance with your hands guarding your face and knees slightly bent. Throw combinations of punches into the open air, such as jabs, crosses, hooks, and uppercuts.",
+      "Incorporate head movement and footwork between combinations, pivoting and stepping as if evading and closing distance on an imaginary opponent.",
+      "Shadow boxing builds punching technique, coordination, and cardiovascular endurance without any equipment. A 150 lb person will burn around 300 calories shadow boxing for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Shadow_Boxing"
+  },
+  {
     "name": "Shotgun Row",
     "force": "pull",
     "level": "beginner",
@@ -18392,7 +18486,7 @@
       "traps"
     ],
     "instructions": [
-      "With a wide stance, hold a dumbell with both hands, grasping the head of the dumbbell instead of the handle. Your arms should be extended and hanging at the waist. This will be your starting position.",
+      "With a wide stance, hold a dumbbell with both hands, grasping the head of the dumbbell instead of the handle. Your arms should be extended and hanging at the waist. This will be your starting position.",
       "Raise the weight until it is above shoulder level, keeping your arms extended. Your torso and hips should remain stationary throughout the movement.",
       "Return to the starting position and repeat for the recommended amount of repetitions."
     ],
@@ -18962,7 +19056,7 @@
     "instructions": [
       "Position the bar at knee height and load it to an appropriate weight.",
       "Take a pronated grip on the bar outside of shoulder width and unhook the bar from the machine. Your arms should be fully extended with your head and chest up. Your elbows should be pointed out with your shoulders back and down. Your hips should be back, loading the tension into the hamstrings. This will be your starting position.",
-      "Initate the movement by forcefully extending the hips and knees, accelerating into the bar. Ensure that you keep your arms straight during this part of the motion.",
+      "Initiate the movement by forcefully extending the hips and knees, accelerating into the bar. Ensure that you keep your arms straight during this part of the motion.",
       "Upon full extension, rebend the hips and knees to lower your receiving position.",
       "Allow the arms to flex at this point, rotating the elbows around the bar to receive it on your shoulders.",
       "Extend through the hips and knees to come to a standing position with the bar racked on your shoulders to complete the movement."
@@ -19805,7 +19899,7 @@
     "instructions": [
       "Position yourself into a staggered stance with the rear foot elevated and front foot forward.",
       "Hold a dumbbell in each hand, letting them hang at the sides. This will be your starting position.",
-      "Begin by descending, flexing your knee and hip to lower your body down. Maintain good posture througout the movement. Keep the front knee in line with the foot as you perform the exercise.",
+      "Begin by descending, flexing your knee and hip to lower your body down. Maintain good posture throughout the movement. Keep the front knee in line with the foot as you perform the exercise.",
       "At the bottom of the movement, drive through the heel to extend the knee and hip to return to the starting position."
     ],
     "category": "strength",
@@ -19861,7 +19955,7 @@
     "instructions": [
       "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders.",
       "At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible. In the brief moment the feet are not actively driving against the platform, the athlete's effort to push the bar up will drive them down. The feet should move forcefully to just outside the hips, turned out as necessary. Receive the bar with your body in a full squat and the arms fully extended overhead.",
-      "Keeping the bar aligned over the front of the heels, your head and chest up, drive throught heels of the feet to move to a standing position. Carefully return the weight to floor."
+      "Keeping the bar aligned over the front of the heels, your head and chest up, drive through heels of the feet to move to a standing position. Carefully return the weight to floor."
     ],
     "category": "strength",
     "images": [
@@ -22758,7 +22852,7 @@
     "instructions": [
       "Allow the dumbbell to hang at arms length between your legs, holding it with both hands. Keep your back straight and your head up.",
       "Swing the dumbbell between your legs, flexing at the hips and bending the knees slightly.",
-      "Powerfully reverse the motion by extending at the hips, knees, and ankles to propel yourself upward, swinging the dumbell over your head.",
+      "Powerfully reverse the motion by extending at the hips, knees, and ankles to propel yourself upward, swinging the dumbbell over your head.",
       "As you land, absorb the impact through your legs and draw the dumbbell to your torso before the next repetition."
     ],
     "category": "plyometrics",
@@ -22948,7 +23042,7 @@
     "instructions": [
       "Attach a weight to a dip belt and secure it around your waist. Grab the pull-up bar with the palms of your hands facing forward. For a medium grip, your hands should be spaced at shoulder width. Both arms should be extended in front of you holding the bar at the chosen grip.",
       "You'll want to bring your torso back about 30 degrees while creating a curvature in your lower back and sticking your chest out. This will be your starting position.",
-      "Now, exhale and pull your torso up until your head is above your hands. Concentrate on squeezing yourshoulder blades back and down as you reach the top contracted position.",
+      "Now, exhale and pull your torso up until your head is above your hands. Concentrate on squeezing your shoulder blades back and down as you reach the top contracted position.",
       "After a brief moment at the top contracted position, inhale and slowly lower your torso back to the starting position with your arms extended and your lats fully stretched."
     ],
     "category": "strength",
