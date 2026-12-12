@@ -4,7 +4,7 @@ Open Public Domain Exercise Dataset in `JSON` format, 800+ exercises with a brow
 
 ### Why?
 
-I started building another fitness related app and was looking for free/open source exercise lists and imagery I stumbled upon
+I started building another fitness related app and was looking for free/open source exercise lists and I stumbled upon
 [exercises.json](https://github.com/wrkout/exercises.json) which was amazing though the data wasn't structured the way I wanted it and I also wanted a browsable/searchable frontend to the data inspired by [this issue](https://github.com/wrkout/exercises.json/issues/5) so I restructured the data and built a simple frontend to it :)
 
 ### What do they look like?
