@@ -54,65 +54,59 @@
     },
     "primaryMuscles": {
       "type": "array",
-      "items": [
-        {
-          "type": "string",
-          "enum": [
-            "abdominals",
-            "abductors",
-            "adductors",
-            "biceps",
-            "calves",
-            "chest",
-            "forearms",
-            "glutes",
-            "hamstrings",
-            "lats",
-            "lower back",
-            "middle back",
-            "neck",
-            "quadriceps",
-            "shoulders",
-            "traps",
-            "triceps"
-          ]
-        }
-      ]
+      "items": {
+        "type": "string",
+        "enum": [
+          "abdominals",
+          "abductors",
+          "adductors",
+          "biceps",
+          "calves",
+          "chest",
+          "forearms",
+          "glutes",
+          "hamstrings",
+          "lats",
+          "lower back",
+          "middle back",
+          "neck",
+          "quadriceps",
+          "shoulders",
+          "traps",
+          "triceps"
+        ]
+      }
     },
     "secondaryMuscles": {
       "type": "array",
-      "items": [
-        {
-          "type": "string",
-          "enum": [
-            "abdominals",
-            "abductors",
-            "adductors",
-            "biceps",
-            "calves",
-            "chest",
-            "forearms",
-            "glutes",
-            "hamstrings",
-            "lats",
-            "lower back",
-            "middle back",
-            "neck",
-            "quadriceps",
-            "shoulders",
-            "traps",
-            "triceps"
-          ]
-        }
-      ]
+      "items": {
+        "type": "string",
+        "enum": [
+          "abdominals",
+          "abductors",
+          "adductors",
+          "biceps",
+          "calves",
+          "chest",
+          "forearms",
+          "glutes",
+          "hamstrings",
+          "lats",
+          "lower back",
+          "middle back",
+          "neck",
+          "quadriceps",
+          "shoulders",
+          "traps",
+          "triceps"
+        ]
+      }
     },
     "instructions": {
       "type": "array",
-      "items": [
-        {
-          "type": "string"
-        }
-      ]
+      "items": {
+        "type": "string"
+      }
     },
     "category": {
       "type": "string",
@@ -128,11 +122,9 @@
     },
     "images": {
       "type": "array",
-      "items": [
-        {
-          "type": "string"
-        }
-      ]
+      "items": {
+        "type": "string"
+      }
     }
   },
   "required": [
