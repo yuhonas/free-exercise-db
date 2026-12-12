@@ -28,6 +28,10 @@ jobs:
         run: make install
       - name: Lint JSON to ensure it conforms with schema
         run: make lint
+      - name: Spellcheck exercise names and instructions
+        run: |
+          sudo apt-get update && sudo apt-get install -y hunspell hunspell-en-us
+          make spellcheck
       - name: Ensure dist/exercises.json is up to date
         run: |
           mv dist/exercises{,.original}.json
