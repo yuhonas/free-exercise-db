@@ -11594,7 +11594,7 @@
     "name": "Lying Crossover",
     "force": "static",
     "level": "expert",
-    "mechanic": "isolation",
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "abductors"
@@ -16185,7 +16185,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": "other",
+    "equipment": "body only",
     "primaryMuscles": [
       "traps"
     ],
