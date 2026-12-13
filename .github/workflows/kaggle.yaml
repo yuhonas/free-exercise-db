@@ -1,0 +1,32 @@
+name: Publish to Kaggle
+
+# Run manually from the Actions tab; pick a branch or tag to publish from
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: Version notes shown on Kaggle
+        required: true
+        default: Open public domain exercise dataset in JSON, 800+ exercises with muscles, equipment, level and step-by-step instructions
+
+jobs:
+  kaggle:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      # not committed, so build it the same way the release workflow does
+      - name: Build newline delimited JSON
+        run: make dist/exercises.nd.json
+      # data only: images stay on GitHub/jsDelivr (exercises/<id>/*.jpg)
+      # version also pushes subtitle/description from kaggle/dataset-metadata.json (not title)
+      - name: Publish new Kaggle dataset version
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          MESSAGE: ${{ inputs.message }}
+        run: |
+          pip install kaggle
+          cp dist/exercises.json dist/exercises.nd.json kaggle/
+          kaggle datasets version -p kaggle -m "$MESSAGE ($GITHUB_REF_NAME)"
