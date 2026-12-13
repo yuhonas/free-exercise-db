@@ -2,6 +2,9 @@
 
 Open Public Domain Exercise Dataset in `JSON` format, 800+ exercises with a browsable public searchable frontend
 
+> [!NOTE]
+> The [Unlicense](http://unlicense.org/) covers the exercise data, but I can't vouch for the images. They came from the upstream project [exercises.json](https://github.com/wrkout/exercises.json) and their original source is unclear, with some [questions raised](https://github.com/wrkout/exercises.json/issues/305) about copyright. If you are shipping a public or commercial app, you should supply your own media assets. See [#13](https://github.com/yuhonas/free-exercise-db/issues/13) for further context and the ongoing conversation, as always contributions welcome
+
 ### Why?
 
 I started building another fitness related app and was looking for free/open source exercise lists and I stumbled upon
@@ -47,14 +50,11 @@ You can check the repo out and use the `JSON` files and images locally
 
 Versioned builds of `exercises.json` and `exercises.nd.json` are attached to each [GitHub release](https://github.com/yuhonas/free-exercise-db/releases), so you can pin to a fixed version of the data
 
-Each release can also be served from the [jsDelivr](https://www.jsdelivr.com/) CDN (amongst others), which is the better option for production (swap `v1.0.0` for any release tag), e.g.
+Each release can also be served from the [jsDelivr](https://www.jsdelivr.com/) CDN (amongst others), for production (swap `v1.0.0` for any release tag), e.g. [https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json](https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json)
 
-* Data: [https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json](https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json)
-* Images: prefix image paths with `https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/exercises/` eg. [Air_Bike/0.jpg](https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/exercises/Air_Bike/0.jpg)
+#### Alternatively (for development)
 
-#### Alternatively
-
-You can self host, or use GitHub's raw hosting (note: it can be rate limited, so I'd avoid it in production). Access the single or combined [exercises.json](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json) and prefix any of the image paths contained in the `JSON` with `https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/` to get a hosted version of the image eg. [Air_Bike/0.jpg](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/0.jpg) or leverage something like [imagekit.io](https://imagekit.io/) for dynamic image resizing which is utilized on the frontend [ example site ](https://github.com/yuhonas/free-exercise-db/blob/main/site/src/components/PhotoGallery.vue#L44-L54)
+You can use GitHub's raw hosting (note: it can be rate limited). Access the single or combined [exercises.json](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json) and prefix any of the image paths contained in the `JSON` with `https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/` to get a hosted version of the image eg. [Air_Bike/0.jpg](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/0.jpg) or leverage something like [imagekit.io](https://imagekit.io/) for dynamic image resizing which is utilized on the example frontend [ example site ](https://github.com/yuhonas/free-exercise-db/blob/main/site/src/components/PhotoGallery.vue#L44-L54)
 
 ### Build tasks
 There are a number of helpful [Makefile](./Makefile) tasks that you can utilize
