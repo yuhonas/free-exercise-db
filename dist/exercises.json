@@ -27,7 +27,7 @@
     "name": "90/90 Hamstring",
     "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
@@ -122,8 +122,8 @@
     "name": "Adductor/Groin",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "adductors"
     ],
@@ -197,7 +197,7 @@
     "name": "All Fours Quad Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -299,7 +299,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -510,7 +510,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -531,8 +531,8 @@
     "name": "Ankle On The Knee",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "glutes"
     ],
@@ -553,7 +553,7 @@
     "name": "Anterior Tibialis-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "calves"
@@ -599,9 +599,9 @@
   },
   {
     "name": "Aqua Jogging",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -624,7 +624,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -866,7 +866,7 @@
   },
   {
     "name": "Balance Board",
-    "force": null,
+    "force": "static",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "other",
@@ -918,7 +918,7 @@
   },
   {
     "name": "Band Assisted Pull-Up",
-    "force": null,
+    "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "other",
@@ -2310,9 +2310,9 @@
   },
   {
     "name": "Bicycling",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -2334,9 +2334,9 @@
   },
   {
     "name": "Bicycling, Stationary",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -2518,7 +2518,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -2767,7 +2767,7 @@
     "name": "Brachialis-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "biceps"
@@ -2813,9 +2813,9 @@
   },
   {
     "name": "Burpees",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -3637,7 +3637,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -3659,7 +3659,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -3680,7 +3680,7 @@
     "name": "Calves-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "calves"
@@ -3753,10 +3753,10 @@
   },
   {
     "name": "Carioca Quick Step",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "adductors"
     ],
@@ -3784,8 +3784,8 @@
     "name": "Cat Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -3908,7 +3908,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "other",
     "primaryMuscles": [
       "lats"
     ],
@@ -3960,7 +3960,7 @@
     "name": "Chair Upper Body Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "shoulders"
@@ -4135,8 +4135,8 @@
     "name": "Child's Pose",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -4188,8 +4188,8 @@
     "name": "Chin To Chest Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "neck"
     ],
@@ -4719,7 +4719,7 @@
   },
   {
     "name": "Conan's Wheel",
-    "force": null,
+    "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
     "equipment": "other",
@@ -4853,8 +4853,8 @@
     "name": "Crossover Reverse Lunge",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -5005,8 +5005,8 @@
     "name": "Dancer's Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -5324,7 +5324,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "chest"
     ],
@@ -5673,7 +5673,7 @@
     "name": "Double Kettlebell Windmill",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "kettlebells",
     "primaryMuscles": [
       "abdominals"
@@ -6583,8 +6583,8 @@
     "name": "Dynamic Back Stretch",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "lats"
     ],
@@ -6604,8 +6604,8 @@
     "name": "Dynamic Chest Stretch",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "chest"
     ],
@@ -6677,7 +6677,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -6723,7 +6723,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "chest"
     ],
@@ -6799,9 +6799,9 @@
   },
   {
     "name": "Elliptical Trainer",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -6990,9 +6990,9 @@
   },
   {
     "name": "Fan Bike",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -7014,7 +7014,7 @@
   },
   {
     "name": "Farmer's Walk",
-    "force": null,
+    "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
     "equipment": "other",
@@ -7195,7 +7195,7 @@
     "force": "pull",
     "level": "intermediate",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -7297,7 +7297,7 @@
     "name": "Foot-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "calves"
@@ -7404,7 +7404,7 @@
     "force": "push",
     "level": "intermediate",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -7642,7 +7642,7 @@
     "name": "Front Leg Raises",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
@@ -7998,7 +7998,7 @@
     "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "adductors"
     ],
@@ -8147,7 +8147,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "other",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -8594,8 +8594,8 @@
     "name": "Hug Knees To Chest",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -8702,7 +8702,7 @@
     "name": "IT Band and Glute Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "abductors"
@@ -8743,7 +8743,7 @@
   },
   {
     "name": "Inchworm",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "body only",
@@ -9032,7 +9032,7 @@
   },
   {
     "name": "Incline Inner Biceps Curl",
-    "force": null,
+    "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
     "equipment": "dumbbell",
@@ -9260,7 +9260,7 @@
   },
   {
     "name": "Internal Rotation with Band",
-    "force": null,
+    "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
     "equipment": "bands",
@@ -9287,7 +9287,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "other",
     "primaryMuscles": [
       "middle back"
     ],
@@ -9364,7 +9364,7 @@
     "force": "pull",
     "level": "intermediate",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -9641,9 +9641,9 @@
   },
   {
     "name": "Jogging, Treadmill",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -9665,9 +9665,9 @@
   },
   {
     "name": "Jumping Jacks",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -9775,7 +9775,7 @@
     "name": "Kettlebell Figure 8",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "kettlebells",
     "primaryMuscles": [
       "abdominals"
@@ -9798,7 +9798,7 @@
   {
     "id": "Kettlebell_Halo",
     "name": "Kettlebell Halo",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "kettlebells",
@@ -10188,9 +10188,9 @@
   },
   {
     "name": "Kickboard Swimming",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -10244,8 +10244,8 @@
     "name": "Knee Across The Body",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "glutes"
     ],
@@ -10345,8 +10345,8 @@
     "name": "Kneeling Arm Drill",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -10425,7 +10425,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "forearms"
     ],
@@ -10471,7 +10471,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -10790,7 +10790,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -11112,7 +11112,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -11135,10 +11135,10 @@
   },
   {
     "name": "Linear Acceleration Wall Drill",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -11251,7 +11251,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -11349,7 +11349,7 @@
     "name": "Lower Back-SMR",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "lower back"
@@ -11370,7 +11370,7 @@
     "name": "Lower Back Curl",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
@@ -11446,7 +11446,7 @@
     "name": "Lying Bent Leg Groin",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "adductors"
@@ -11594,7 +11594,7 @@
     "name": "Lying Crossover",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "abductors"
@@ -11689,7 +11689,7 @@
     "name": "Lying Glute",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "glutes"
@@ -11714,7 +11714,7 @@
     "name": "Lying Hamstring",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "hamstrings"
@@ -11835,9 +11835,9 @@
   },
   {
     "name": "Lying Prone Quadriceps",
-    "force": null,
+    "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -12187,7 +12187,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "middle back"
     ],
@@ -12261,7 +12261,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -12283,10 +12283,10 @@
   },
   {
     "name": "Moving Claw Series",
-    "force": null,
+    "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -12484,7 +12484,7 @@
     "name": "Neck-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "neck"
@@ -12632,7 +12632,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -13260,7 +13260,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "lats"
     ],
@@ -13469,8 +13469,8 @@
     "name": "One Half Locust",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -13496,7 +13496,7 @@
     "name": "One Handed Hang",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "lats"
@@ -13519,7 +13519,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "glutes"
     ],
@@ -13653,7 +13653,7 @@
     "name": "Overhead Lat",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "lats"
@@ -13734,7 +13734,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
     ],
@@ -13759,7 +13759,7 @@
     "name": "Overhead Triceps",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "triceps"
@@ -13975,7 +13975,7 @@
     "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -13996,7 +13996,7 @@
     "name": "Peroneals-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "calves"
@@ -14017,7 +14017,7 @@
     "name": "Peroneals Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "calves"
@@ -14290,7 +14290,7 @@
     "name": "Posterior Tibialis Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "calves"
@@ -14618,7 +14618,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -14716,7 +14716,7 @@
   },
   {
     "name": "Push-Up Wide",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "body only",
@@ -14952,7 +14952,7 @@
     "name": "Pyramid",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "exercise ball",
     "primaryMuscles": [
       "lower back"
@@ -14975,7 +14975,7 @@
     "name": "Quad Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -15123,7 +15123,7 @@
     "name": "Rear Leg Raises",
     "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -15142,9 +15142,9 @@
   },
   {
     "name": "Recumbent Bike",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -15553,7 +15553,7 @@
     "name": "Reverse Hyperextension",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "machine",
     "primaryMuscles": [
       "hamstrings"
@@ -15656,7 +15656,7 @@
     "name": "Rhomboids-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "middle back"
@@ -15677,7 +15677,7 @@
   },
   {
     "name": "Rickshaw Carry",
-    "force": null,
+    "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
     "equipment": "other",
@@ -15949,9 +15949,9 @@
   },
   {
     "name": "Rope Jumping",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -15998,7 +15998,7 @@
     "name": "Round The World Shoulder Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "shoulders"
@@ -16021,9 +16021,9 @@
   },
   {
     "name": "Rowing, On Water",
-    "force": null,
+    "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "lats"
@@ -16044,9 +16044,9 @@
   },
   {
     "name": "Rowing, Stationary",
-    "force": null,
+    "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -16075,8 +16075,8 @@
     "name": "Runner's Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -16097,9 +16097,9 @@
   },
   {
     "name": "Running, Treadmill",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -16185,7 +16185,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "traps"
     ],
@@ -16512,8 +16512,8 @@
     "name": "Seated Calf Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -16713,8 +16713,8 @@
     "name": "Seated Floor Hamstring Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -16736,7 +16736,7 @@
     "name": "Seated Front Deltoid",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
@@ -16760,7 +16760,7 @@
     "name": "Seated Glute",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "glutes"
@@ -16809,8 +16809,8 @@
     "name": "Seated Hamstring",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -16833,7 +16833,7 @@
     "name": "Seated Hamstring and Calf Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "hamstrings"
@@ -17008,7 +17008,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
     ],
@@ -17177,9 +17177,9 @@
   },
   {
     "name": "Shadow Boxing",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
@@ -17228,8 +17228,8 @@
     "name": "Shoulder Circles",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -17275,8 +17275,8 @@
     "name": "Shoulder Raise",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -17297,8 +17297,8 @@
     "name": "Shoulder Stretch",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -17317,8 +17317,8 @@
     "name": "Side-Lying Floor Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "lats"
     ],
@@ -17338,7 +17338,7 @@
     "name": "Side Bridge",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
@@ -17453,7 +17453,7 @@
     "name": "Side Leg Raises",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "adductors"
@@ -17476,7 +17476,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "adductors"
     ],
@@ -17500,7 +17500,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "neck"
     ],
@@ -17521,7 +17521,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -17578,7 +17578,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -17704,7 +17704,7 @@
     "name": "Single-Cone Sprint Drill",
     "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -17859,7 +17859,7 @@
   },
   {
     "name": "Single Dumbbell Raise",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "isolation",
     "equipment": "dumbbell",
@@ -17986,8 +17986,8 @@
     "name": "Sit Squats",
     "force": "push",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -18010,9 +18010,9 @@
   },
   {
     "name": "Skating",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -18376,7 +18376,7 @@
   },
   {
     "name": "Smith Machine Decline Press",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "machine",
@@ -19071,7 +19071,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "other",
     "primaryMuscles": [
       "middle back"
     ],
@@ -19248,8 +19248,8 @@
     "name": "Split Squats",
     "force": "push",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -19419,9 +19419,9 @@
   },
   {
     "name": "Stairmaster",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -19927,7 +19927,7 @@
     "name": "Standing Elevated Quad Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -19973,8 +19973,8 @@
     "name": "Standing Gastrocnemius Calf Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "other",
     "primaryMuscles": [
       "calves"
     ],
@@ -19997,7 +19997,7 @@
     "name": "Standing Hamstring and Calf Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "hamstrings"
@@ -20045,7 +20045,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -20091,8 +20091,8 @@
     "name": "Standing Lateral Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
     ],
@@ -20454,7 +20454,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -20501,7 +20501,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -20521,8 +20521,8 @@
     "name": "Standing Toe Touches",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -20642,9 +20642,9 @@
   },
   {
     "name": "Step Mill",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -21263,9 +21263,9 @@
   },
   {
     "name": "Swimming, Backstroke",
-    "force": null,
+    "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "lats"
@@ -21286,9 +21286,9 @@
   },
   {
     "name": "Swimming, Breaststroke",
-    "force": null,
+    "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "chest"
@@ -21309,9 +21309,9 @@
   },
   {
     "name": "Swimming, Butterfly",
-    "force": null,
+    "force": "pull",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "lats"
@@ -21332,9 +21332,9 @@
   },
   {
     "name": "Swimming, Freestyle",
-    "force": null,
+    "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "lats"
@@ -21411,8 +21411,8 @@
     "name": "The Straddle",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -21543,7 +21543,7 @@
     "name": "Torso Rotation",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "exercise ball",
     "primaryMuscles": [
       "abdominals"
@@ -21562,10 +21562,10 @@
   },
   {
     "name": "Trail Running/Walking",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -21638,8 +21638,8 @@
     "name": "Tricep Side Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "triceps"
     ],
@@ -21756,7 +21756,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "triceps"
     ],
@@ -21953,8 +21953,8 @@
     "name": "Upper Back-Leg Grab",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -21977,8 +21977,8 @@
     "name": "Upper Back Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "middle back"
     ],
@@ -22074,8 +22074,8 @@
     "name": "Upward Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -22180,9 +22180,9 @@
   },
   {
     "name": "Walking, Treadmill",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -22711,8 +22711,8 @@
     "name": "Windmills",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "abductors"
     ],
@@ -22737,8 +22737,8 @@
     "name": "World's Greatest Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -22831,7 +22831,7 @@
   },
   {
     "name": "Yoke Walk",
-    "force": null,
+    "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
     "equipment": "other",

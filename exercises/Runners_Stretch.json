@@ -2,8 +2,8 @@
   "name": "Runner's Stretch",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "compound",
+  "equipment": "body only",
   "primaryMuscles": [
     "hamstrings"
   ],

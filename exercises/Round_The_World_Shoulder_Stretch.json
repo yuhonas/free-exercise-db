@@ -2,7 +2,7 @@
   "name": "Round The World Shoulder Stretch",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "shoulders"

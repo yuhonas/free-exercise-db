@@ -2,7 +2,7 @@
   "name": "Seated Hamstring and Calf Stretch",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "hamstrings"

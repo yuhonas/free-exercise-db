@@ -1,8 +1,8 @@
 {
   "name": "Swimming, Breaststroke",
-  "force": null,
+  "force": "pull",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
     "chest"

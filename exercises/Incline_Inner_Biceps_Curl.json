@@ -1,6 +1,6 @@
 {
   "name": "Incline Inner Biceps Curl",
-  "force": null,
+  "force": "pull",
   "level": "beginner",
   "mechanic": "isolation",
   "equipment": "dumbbell",

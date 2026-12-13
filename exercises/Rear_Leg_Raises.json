@@ -2,7 +2,7 @@
   "name": "Rear Leg Raises",
   "force": "push",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "body only",
   "primaryMuscles": [
     "quadriceps"

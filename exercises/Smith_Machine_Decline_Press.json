@@ -1,6 +1,6 @@
 {
   "name": "Smith Machine Decline Press",
-  "force": null,
+  "force": "push",
   "level": "beginner",
   "mechanic": "compound",
   "equipment": "machine",

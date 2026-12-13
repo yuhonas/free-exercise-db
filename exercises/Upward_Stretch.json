@@ -2,8 +2,8 @@
   "name": "Upward Stretch",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "isolation",
+  "equipment": "body only",
   "primaryMuscles": [
     "shoulders"
   ],

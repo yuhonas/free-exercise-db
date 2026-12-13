@@ -2,7 +2,7 @@
   "name": "Anterior Tibialis-SMR",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "calves"

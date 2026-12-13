@@ -2,7 +2,7 @@
   "name": "Lower Back-SMR",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "foam roll",
   "primaryMuscles": [
     "lower back"

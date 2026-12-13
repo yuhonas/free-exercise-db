@@ -1,7 +1,7 @@
 {
   "id": "Kettlebell_Halo",
   "name": "Kettlebell Halo",
-  "force": null,
+  "force": "push",
   "level": "beginner",
   "mechanic": "compound",
   "equipment": "kettlebells",

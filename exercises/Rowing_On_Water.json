@@ -1,8 +1,8 @@
 {
   "name": "Rowing, On Water",
-  "force": null,
+  "force": "pull",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
     "lats"

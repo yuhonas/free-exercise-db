@@ -1,8 +1,8 @@
 {
   "name": "Swimming, Freestyle",
-  "force": null,
+  "force": "pull",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
     "lats"

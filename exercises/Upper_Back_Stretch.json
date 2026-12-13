@@ -2,8 +2,8 @@
   "name": "Upper Back Stretch",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "isolation",
+  "equipment": "body only",
   "primaryMuscles": [
     "middle back"
   ],

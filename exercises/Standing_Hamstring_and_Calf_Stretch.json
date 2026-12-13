@@ -2,7 +2,7 @@
   "name": "Standing Hamstring and Calf Stretch",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "hamstrings"

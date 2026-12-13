@@ -2,8 +2,8 @@
   "name": "Knee Across The Body",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "compound",
+  "equipment": "body only",
   "primaryMuscles": [
     "glutes"
   ],

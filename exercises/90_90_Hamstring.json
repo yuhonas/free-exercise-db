@@ -2,7 +2,7 @@
   "name": "90/90 Hamstring",
   "force": "push",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "body only",
   "primaryMuscles": [
     "hamstrings"

@@ -1,8 +1,8 @@
 {
   "name": "Bicycling",
-  "force": null,
+  "force": "push",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
     "quadriceps"
