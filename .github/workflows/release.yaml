@@ -1,0 +1,32 @@
+name: Release
+
+# Push a version tag to publish a release, eg.
+#   git tag v1.0.0 && git push origin v1.0.0
+on:
+  push:
+    tags: ['v*']
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yaml
+    # ci.yaml's deploy job declares these; a caller must grant them even though deploy is skipped on tags
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+  release:
+    needs: ci
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      # dist/exercises.json is already verified up to date by ci.yaml
+      - name: Build newline delimited JSON
+        run: make dist/exercises.nd.json
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/exercises.json dist/exercises.nd.json --generate-notes

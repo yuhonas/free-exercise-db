@@ -12,10 +12,12 @@ on:
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
+  # Allows release.yaml to run CI before publishing
+  workflow_call:
 
-# Allow one concurrent deployment
+# Allow one concurrent run per ref, so a tag release and a main deploy don't cancel each other
 concurrency:
-  group: 'pages'
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -28,6 +30,10 @@ jobs:
         run: make install
       - name: Lint JSON to ensure it conforms with schema
         run: make lint
+      - name: Spellcheck exercise names and instructions
+        run: |
+          sudo apt-get update && sudo apt-get install -y hunspell hunspell-en-us
+          make spellcheck
       - name: Ensure dist/exercises.json is up to date
         run: |
           mv dist/exercises{,.original}.json
@@ -37,7 +43,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
       # Install NPM dependencies, cache them correctly
       # and run all Cypress tests
       - name: Run E2E Test's
@@ -62,9 +68,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
       - name: Set up Node
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
           node-version: 18
           cache: 'npm'

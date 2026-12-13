@@ -4,7 +4,7 @@ Open Public Domain Exercise Dataset in `JSON` format, 800+ exercises with a brow
 
 ### Why?
 
-I started building another fitness related app and was looking for free/open source exercise lists and imagery I stumbled upon
+I started building another fitness related app and was looking for free/open source exercise lists and I stumbled upon
 [exercises.json](https://github.com/wrkout/exercises.json) which was amazing though the data wasn't structured the way I wanted it and I also wanted a browsable/searchable frontend to the data inspired by [this issue](https://github.com/wrkout/exercises.json/issues/5) so I restructured the data and built a simple frontend to it :)
 
 ### What do they look like?
@@ -43,9 +43,18 @@ To further explore the data, you can use [lite.datasette.io](https://lite.datase
 
 You can check the repo out and use the `JSON` files and images locally
 
+#### Releases
+
+Versioned builds of `exercises.json` and `exercises.nd.json` are attached to each [GitHub release](https://github.com/yuhonas/free-exercise-db/releases), so you can pin to a fixed version of the data
+
+Each release can also be served from the [jsDelivr](https://www.jsdelivr.com/) CDN (amongst others), which is the better option for production (swap `v1.0.0` for any release tag), e.g.
+
+* Data: [https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json](https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json)
+* Images: prefix image paths with `https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/exercises/` eg. [Air_Bike/0.jpg](https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/exercises/Air_Bike/0.jpg)
+
 #### Alternatively
 
-You can leverage github's hosting and access the single or combined [exercises.json](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json) and prefix any of image path's contained in the `JSON` with `https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/` to get a hosted version of the image eg. [Air_Bike/0.jpg](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/0.jpg) or leverage something like [imagekit.io](https://imagekit.io/) for dynamic image resizing which is utlized on the frontend [ example site ](https://github.com/yuhonas/free-exercise-db/blob/main/site/src/components/PhotoGallery.vue#L44-L54)
+You can self host, or use GitHub's raw hosting (note: it can be rate limited, so I'd avoid it in production). Access the single or combined [exercises.json](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json) and prefix any of the image paths contained in the `JSON` with `https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/` to get a hosted version of the image eg. [Air_Bike/0.jpg](https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/0.jpg) or leverage something like [imagekit.io](https://imagekit.io/) for dynamic image resizing which is utilized on the frontend [ example site ](https://github.com/yuhonas/free-exercise-db/blob/main/site/src/components/PhotoGallery.vue#L44-L54)
 
 ### Build tasks
 There are a number of helpful [Makefile](./Makefile) tasks that you can utilize
