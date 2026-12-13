@@ -2,8 +2,8 @@
   "name": "Split Squats",
   "force": "push",
   "level": "intermediate",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "compound",
+  "equipment": "body only",
   "primaryMuscles": [
     "hamstrings"
   ],

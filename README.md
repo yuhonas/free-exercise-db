@@ -2,8 +2,10 @@
 
 Open Public Domain Exercise Dataset in `JSON` format, 800+ exercises with a browsable public searchable frontend
 
-> [!NOTE]
-> The [Unlicense](http://unlicense.org/) covers the exercise data, but I can't vouch for the images. They came from the upstream project [exercises.json](https://github.com/wrkout/exercises.json) and their original source is unclear, with some [questions raised](https://github.com/wrkout/exercises.json/issues/305) about copyright. If you are shipping a public or commercial app, you should supply your own media assets. See [#13](https://github.com/yuhonas/free-exercise-db/issues/13) for further context and the ongoing conversation, as always contributions welcome
+### License & Attribution
+
+* **Exercise Data (JSON):** Released into the public domain under [The Unlicense](LICENSE), adapted and re-worked from the upstream project [wrkout/exercises.json](https://github.com/wrkout/exercises.json).
+* **Exercise Images:** **Not covered by The Unlicense.** These images were originally sourced from the web without confirmed copyright clearance. Do not assume they are public domain; review copyright ownership before using them in commercial or public-facing projects
 
 ### Why?
 
@@ -139,17 +141,9 @@ npm run lint
 
 ### TODO
 
-#### Incomplete fields
-
-The following fields are incomplete in _some_ `JSON` files and in such have had to allow `null` in [schema.json](./schema.json)
-
-* force
-* mechanic
-* equipment
-
 #### Images
 
-There are also a small number of duplicate images eg.
+There are a small number of duplicate images eg.
 
 ```sh
 jdupes --summarize --recurse .

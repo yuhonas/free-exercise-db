@@ -2,8 +2,8 @@
   "name": "Crossover Reverse Lunge",
   "force": "pull",
   "level": "intermediate",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "compound",
+  "equipment": "body only",
   "primaryMuscles": [
     "lower back"
   ],

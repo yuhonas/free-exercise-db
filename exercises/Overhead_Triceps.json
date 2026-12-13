@@ -2,7 +2,7 @@
   "name": "Overhead Triceps",
   "force": "static",
   "level": "expert",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "body only",
   "primaryMuscles": [
     "triceps"

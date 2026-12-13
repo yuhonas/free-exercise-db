@@ -1,6 +1,6 @@
 {
   "name": "Push-Up Wide",
-  "force": null,
+  "force": "push",
   "level": "beginner",
   "mechanic": "compound",
   "equipment": "body only",

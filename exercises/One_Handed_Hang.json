@@ -2,7 +2,7 @@
   "name": "One Handed Hang",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "lats"

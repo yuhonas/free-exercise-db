@@ -2,7 +2,7 @@
   "name": "Kettlebell Figure 8",
   "force": "pull",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "kettlebells",
   "primaryMuscles": [
     "abdominals"

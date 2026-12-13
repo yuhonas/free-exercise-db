@@ -2,7 +2,7 @@
   "name": "Torso Rotation",
   "force": "pull",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "exercise ball",
   "primaryMuscles": [
     "abdominals"

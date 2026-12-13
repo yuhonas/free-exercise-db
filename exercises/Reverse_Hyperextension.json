@@ -2,7 +2,7 @@
   "name": "Reverse Hyperextension",
   "force": "pull",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "machine",
   "primaryMuscles": [
     "hamstrings"

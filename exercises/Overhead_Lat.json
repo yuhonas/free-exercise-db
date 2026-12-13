@@ -2,7 +2,7 @@
   "name": "Overhead Lat",
   "force": "static",
   "level": "expert",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "lats"

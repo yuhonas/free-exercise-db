@@ -1,6 +1,6 @@
 {
   "name": "Conan's Wheel",
-  "force": null,
+  "force": "static",
   "level": "intermediate",
   "mechanic": "compound",
   "equipment": "other",

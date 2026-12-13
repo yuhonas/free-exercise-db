@@ -1,9 +1,9 @@
 {
   "name": "Moving Claw Series",
-  "force": null,
+  "force": "pull",
   "level": "beginner",
   "mechanic": "compound",
-  "equipment": null,
+  "equipment": "body only",
   "primaryMuscles": [
     "hamstrings"
   ],

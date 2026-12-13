@@ -3,7 +3,7 @@
   "force": "push",
   "level": "beginner",
   "mechanic": "isolation",
-  "equipment": null,
+  "equipment": "body only",
   "primaryMuscles": [
     "shoulders"
   ],

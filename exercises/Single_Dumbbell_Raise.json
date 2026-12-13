@@ -1,6 +1,6 @@
 {
   "name": "Single Dumbbell Raise",
-  "force": null,
+  "force": "push",
   "level": "beginner",
   "mechanic": "isolation",
   "equipment": "dumbbell",

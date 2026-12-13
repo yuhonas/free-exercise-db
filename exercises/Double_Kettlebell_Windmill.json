@@ -2,7 +2,7 @@
   "name": "Double Kettlebell Windmill",
   "force": "pull",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "kettlebells",
   "primaryMuscles": [
     "abdominals"

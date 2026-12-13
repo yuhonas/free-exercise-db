@@ -2,7 +2,7 @@
   "name": "Chair Upper Body Stretch",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "shoulders"

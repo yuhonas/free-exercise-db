@@ -2,7 +2,7 @@
   "name": "Lying Crossover",
   "force": "static",
   "level": "expert",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "body only",
   "primaryMuscles": [
     "abductors"

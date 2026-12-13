@@ -2,8 +2,8 @@
   "name": "Adductor/Groin",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "isolation",
+  "equipment": "body only",
   "primaryMuscles": [
     "adductors"
   ],

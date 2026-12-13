@@ -2,7 +2,7 @@
   "name": "Pyramid",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "exercise ball",
   "primaryMuscles": [
     "lower back"

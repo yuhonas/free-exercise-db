@@ -1,6 +1,6 @@
 {
   "name": "Yoke Walk",
-  "force": null,
+  "force": "static",
   "level": "intermediate",
   "mechanic": "compound",
   "equipment": "other",
