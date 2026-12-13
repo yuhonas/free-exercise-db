@@ -1,8 +1,8 @@
 {
   "name": "Shuttle Runs",
-  "force": null,
+  "force": "push",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
     "quadriceps"

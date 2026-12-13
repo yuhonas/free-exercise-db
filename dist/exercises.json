@@ -695,9 +695,9 @@
   },
   {
     "name": "Assault Runner",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -2885,9 +2885,9 @@
   },
   {
     "name": "Butt Kicks",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
@@ -8514,9 +8514,9 @@
   },
   {
     "name": "High Knees",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -8537,9 +8537,9 @@
   },
   {
     "name": "Hiking",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -8560,10 +8560,10 @@
   },
   {
     "name": "Hill Sprints",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -16187,9 +16187,9 @@
   },
   {
     "name": "Rucking",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -16235,10 +16235,10 @@
   },
   {
     "name": "Running, Outdoor",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -17476,9 +17476,9 @@
   },
   {
     "name": "Shuttle Runs",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -19454,10 +19454,10 @@
   },
   {
     "name": "Sprints",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -22385,10 +22385,10 @@
   },
   {
     "name": "Walking, Outdoor",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],

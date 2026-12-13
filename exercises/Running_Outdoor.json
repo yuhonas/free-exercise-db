@@ -1,9 +1,9 @@
 {
   "name": "Running, Outdoor",
-  "force": null,
+  "force": "push",
   "level": "beginner",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "compound",
+  "equipment": "body only",
   "primaryMuscles": [
     "quadriceps"
   ],

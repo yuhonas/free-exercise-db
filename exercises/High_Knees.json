@@ -1,8 +1,8 @@
 {
   "name": "High Knees",
-  "force": null,
+  "force": "push",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "body only",
   "primaryMuscles": [
     "quadriceps"

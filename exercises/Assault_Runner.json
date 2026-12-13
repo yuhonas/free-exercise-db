@@ -1,8 +1,8 @@
 {
   "name": "Assault Runner",
-  "force": null,
+  "force": "push",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "machine",
   "primaryMuscles": [
     "quadriceps"
