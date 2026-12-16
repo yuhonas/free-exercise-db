@@ -65,7 +65,7 @@ docker build -f mcp/Dockerfile -t free-exercise-db-mcp .
 docker run -p 3000:3000 -e ALLOWED_HOSTS=your.domain free-exercise-db-mcp
 ```
 
-The image listens on `0.0.0.0:3000` in HTTP mode, so `ALLOWED_HOSTS` is required. It has a `HEALTHCHECK` on `/health`. The root `.dockerignore` sends only what this image needs.
+The image listens on port 3000 on every interface, IPv4 and IPv6 (`HOST=::`, so health checks against `localhost` work), in HTTP mode, so `ALLOWED_HOSTS` is required. It has a `HEALTHCHECK` on `/health`. The root `.dockerignore` sends only what this image needs.
 
 ### Environment
 

@@ -16,7 +16,9 @@ COPY schema.json /app/schema.json
 RUN npm run build && npm prune --omit=dev
 
 FROM node:24-alpine
-ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000
+# :: listens on IPv4 and IPv6: in Alpine, localhost resolves to ::1 first, so a probe of
+# http://localhost:3000 (Coolify's default) is refused when only 0.0.0.0 is bound
+ENV NODE_ENV=production HOST=:: PORT=3000
 WORKDIR /app
 COPY --from=build /app/mcp/package.json ./
 COPY --from=build /app/mcp/node_modules ./node_modules
