@@ -5,7 +5,7 @@ Open Public Domain Exercise Dataset in `JSON` format, 800+ exercises with a brow
 ### License & Attribution
 
 * **Exercise Data (JSON):** Released into the public domain under [The Unlicense](LICENSE), adapted and re-worked from the upstream project [wrkout/exercises.json](https://github.com/wrkout/exercises.json).
-* **Exercise Images:** These images were originally sourced from an upstream project Do not assume they are public domain; review copyright ownership before using them in commercial or public-facing projects, for more context or to contribute see the open issue at https://github.com/yuhonas/free-exercise-db/issues/13
+* **Exercise Images:** The Unlicense covers the JSON data only, not the images. The images come from the upstream project [wrkout/exercises.json](https://github.com/wrkout/exercises.json), whose [CONTRIBUTING.md](https://github.com/wrkout/exercises.json/blob/master/CONTRIBUTING.md) states they were "scrapped off the internet", that the author does not own their copyright, and advises against using them in commercial projects. Do not assume they are public domain; review copyright ownership before using them in commercial or public-facing projects. For more context or to contribute, see the open issue at https://github.com/yuhonas/free-exercise-db/issues/13
 
 ### Why?
 
