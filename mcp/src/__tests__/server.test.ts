@@ -76,6 +76,12 @@ describe('MCP server over HTTP', () => {
 
   it('lists the tools and searches', () => exercise(client));
 
+  it('answers /health with 200', async () => {
+    const res = await fetch(new URL('/health', url));
+    expect(res.status).toBe(200);
+    expect(await res.text()).toBe('ok\n');
+  });
+
   it('answers 404 outside /mcp and 403 to a foreign Host header', async () => {
     expect((await fetch(new URL('/', url))).status).toBe(404);
     // fetch drops a custom Host header, so use node:http for this one

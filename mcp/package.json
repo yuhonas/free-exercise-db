@@ -16,7 +16,7 @@
   },
   "scripts": {
     "prepare-data": "mkdir -p data && cp ../dist/exercises.json ../schema.json data/",
-    "build": "npm run prepare-data && tsc",
+    "build": "npm run prepare-data && tsc -p tsconfig.build.json",
     "start": "node dist/index.js",
     "start:http": "node dist/index.js --http",
     "test": "npm run prepare-data && vitest run"

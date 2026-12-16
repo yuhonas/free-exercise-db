@@ -54,6 +54,19 @@ npm run start:http   # http://127.0.0.1:3000/mcp
 
 The endpoint is stateless and answers only at `/mcp`. On loopback it rejects foreign `Host` and `Origin` headers (DNS rebinding protection). To serve it publicly, set `HOST=0.0.0.0` and `ALLOWED_HOSTS` to the public host name(s); it refuses to start on a non-loopback host without them. Put it behind a TLS-terminating proxy.
 
+`GET /health` answers `200 ok` for health checks, before the Host checks.
+
+### Docker
+
+Build from the repository root (the image bundles `dist/exercises.json` and `schema.json`):
+
+```sh
+docker build -f mcp/Dockerfile -t free-exercise-db-mcp .
+docker run -p 3000:3000 -e ALLOWED_HOSTS=your.domain free-exercise-db-mcp
+```
+
+The image listens on `0.0.0.0:3000` in HTTP mode, so `ALLOWED_HOSTS` is required. It has a `HEALTHCHECK` on `/health`. The root `.dockerignore` sends only what this image needs.
+
 ### Environment
 
 | Variable | Default | |

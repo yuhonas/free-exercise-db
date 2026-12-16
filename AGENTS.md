@@ -59,6 +59,7 @@ npm run start:http   # Streamable HTTP at http://127.0.0.1:3000/mcp
 
 - TypeScript on the MCP SDK v2 (`@modelcontextprotocol/server`, `@modelcontextprotocol/node`; the v1 `@modelcontextprotocol/sdk` package is a different API).
 - `src/catalog.ts`: pure search/filter/substitute logic, no MCP. `src/server.ts`: tool registration (zod schemas built from the `schema.json` enums). `src/index.ts`: stdio by default, `--http` for stateless Streamable HTTP with Host/Origin guards.
+- `mcp/Dockerfile` builds from the repo root (root `.dockerignore` is an allowlist for it; add new source files there). The image runs `--http` on port 3000, needs `ALLOWED_HOSTS`, and checks `GET /health`. The build uses `tsconfig.build.json` (no tests); `tsconfig.json` also covers the tests for the editor.
 - The server bundles a copy of the data: after changing exercises, rebuild `dist/exercises.json` first, then `npm run build` here.
 
 ## CI / release (`.github/workflows/`)

@@ -48,6 +48,12 @@ export function startHttp(catalog: Catalog, port: number, host: string): HttpSer
 
   const http = createHttpServer(async (req, res) => {
     const path = new URL(req.url ?? '/', 'http://localhost').pathname;
+    // Liveness probe for container health checks: before the Host guards, since the probe
+    // comes from inside the container with a Host that is not the public name
+    if (path === '/health' && (req.method === 'GET' || req.method === 'HEAD')) {
+      res.writeHead(200, { 'content-type': 'text/plain' }).end('ok\n');
+      return;
+    }
     if (path !== '/mcp') {
       res.writeHead(404, { 'content-type': 'text/plain' }).end('Not found: the MCP endpoint is /mcp\n');
       return;

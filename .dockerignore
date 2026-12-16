@@ -1,0 +1,10 @@
+# Only mcp/Dockerfile builds from this context: send just what it needs
+*
+!mcp/package.json
+!mcp/package-lock.json
+!mcp/tsconfig.json
+!mcp/tsconfig.build.json
+!mcp/src
+mcp/src/__tests__
+!dist/exercises.json
+!schema.json
