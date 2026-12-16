@@ -50,7 +50,15 @@ You can check the repo out and use the `JSON` files and images locally
 
 #### Releases
 
-Versioned builds of `exercises.json` and `exercises.nd.json` are attached to each [GitHub release](https://github.com/yuhonas/free-exercise-db/releases), so you can pin to a fixed version of the data
+Versioned builds are attached to each [GitHub release](https://github.com/yuhonas/free-exercise-db/releases), so you can pin to a fixed version of the data:
+
+* `exercises.json`: a single array of all exercises
+* `exercises.nd.json`: newline delimited JSON, eg. for PostgreSQL `COPY`
+* `exercises.csv`: one row per exercise; list fields (muscles, instructions, images) are JSON text
+* `exercises.sqlite`: an `exercises` table keyed by `id`; list fields are JSON text, query them with `json_each`
+* `exercises.parquet`: list fields are native lists
+
+To build them locally run `make install` then `make formats`
 
 Each release can also be served from the [jsDelivr](https://www.jsdelivr.com/) CDN (amongst others), for production (swap `v1.0.0` for any release tag), e.g. [https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json](https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json)
 

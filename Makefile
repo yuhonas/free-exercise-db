@@ -1,4 +1,4 @@
-.PHONY: lint check_dupes check_missing_images spellcheck install
+.PHONY: lint check_dupes check_missing_images spellcheck install formats
 
 sources := $(sort $(wildcard ./exercises/**.json))
 
@@ -21,7 +21,7 @@ spellcheck:
 			jq -r '.name, .instructions[]' $$f | hunspell -d en_US -p .hunspell_wordlist -l | sort -u | sed "s|^|$$f: |"; \
 		done); echo "$$out"; test -z "$$out"
 install:
-		pip install check-jsonschema
+		pip install check-jsonschema duckdb
 dist/exercises.json: $(sources)
 		# requires jq
 		# brew install jq (for macos)
@@ -33,8 +33,9 @@ dist/exercises.nd.json: $(sources)
 	  # https://konbert.com/blog/import-json-into-postgres-using-copy
 		# https://www.postgresql.org/docs/current/sql-copy.html
 		jq -s '.[]' $^ > $@
-dist/exercises.csv: dist/exercises.json
-		# output to csv format
-		# requires in2csv which is part of
-		# https://csvkit.readthedocs.io/
-		in2csv ./dist/exercises.json > $@
+# CSV and SQLite keep the list fields as JSON text, Parquet as native lists
+# Parquet requires duckdb (make install)
+dist/exercises.csv dist/exercises.sqlite dist/exercises.parquet: dist/exercises.json scripts/export_formats.py
+		python3 scripts/export_formats.py $< $@
+# every file attached to a release
+formats: dist/exercises.nd.json dist/exercises.csv dist/exercises.sqlite dist/exercises.parquet

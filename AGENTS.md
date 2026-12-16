@@ -12,19 +12,19 @@ A public-domain exercise **dataset** (887 exercises) plus a small Vue 3 frontend
 - `exercises/<id>/0.jpg, 1.jpg, ...`: images. The `images` array stores paths relative to `exercises/` (e.g. `Air_Bike/0.jpg`). An empty `images` array is allowed; the site falls back to a placeholder.
 - Every field in the schema is required, and `force`, `level`, `mechanic`, `equipment`, `category` and the muscle lists are closed enums. Adding a new value means editing `schema.json`, and the site/README where relevant.
 - `dist/exercises.json` is a **committed, generated** file (all exercises as one array, sorted by filename). After adding or editing any exercise, regenerate it with `make dist/exercises.json`; CI fails if it is stale.
-- `dist/exercises.nd.json` (newline-delimited, for PostgreSQL `COPY`) is **not** committed; the release and Kaggle workflows build it.
+- The other `dist/` files (`exercises.nd.json`, `.csv`, `.sqlite`, `.parquet`) are **not** committed (gitignored). `make formats` builds them from `dist/exercises.json` (CSV/SQLite/Parquet via `scripts/export_formats.py`; CSV and SQLite keep list fields as JSON text, Parquet as native lists). CI runs it, and `release.yaml` attaches all of them to each `v*` release.
 - Image licensing: the Unlicense covers the JSON only. The images come from upstream and are not public domain (see README and `TODO.md`).
 
 ## Data commands (repo root, need `jq`)
 
 ```sh
-make install                # pip install check-jsonschema
+make install                # pip install check-jsonschema duckdb
 make lint                   # validate every exercise against schema.json
 make spellcheck             # hunspell over names + instructions; needs hunspell + en_US dict
 make check_dupes            # prints duplicate ids (empty output = OK)
 make check_missing_images   # lists exercises with an empty images array
 make dist/exercises.json    # rebuild the combined file
-make dist/exercises.nd.json # build NDJSON
+make formats                # build NDJSON, CSV, SQLite and Parquet into dist/ (Parquet needs duckdb)
 ```
 
 Words the spellcheck flags but that are valid fitness jargon go into `.hunspell_wordlist` (lowercase, one per line).
@@ -50,8 +50,8 @@ How the site uses the data:
 
 ## CI / release (`.github/workflows/`)
 
-- `ci.yaml` (push/PR to main): schema lint, spellcheck, check that `dist/exercises.json` is up to date, Cypress e2e, then deploy the site to GitHub Pages (main only).
-- `release.yaml`: pushing a `v*` tag runs CI, then creates a GitHub release with `exercises.json` and `exercises.nd.json` attached (consumers pin via jsDelivr `@<tag>`).
+- `ci.yaml` (push/PR to main): schema lint, spellcheck, check that `dist/exercises.json` is up to date, `make formats`, Cypress e2e, then deploy the site to GitHub Pages (main only).
+- `release.yaml`: pushing a `v*` tag runs CI, then creates a GitHub release with the JSON, NDJSON, CSV, SQLite and Parquet files attached (consumers pin via jsDelivr `@<tag>`).
 - `kaggle.yaml`: manual dispatch; publishes to Kaggle using `kaggle/dataset-metadata.json`. Other files in `kaggle/` are gitignored.
 
 `TODO.md` holds the project roadmap (v2: CC0 media, motion data, substitution graph, distribution packages, translations).
