@@ -94,6 +94,10 @@ _Note: requires [jq](https://stedolan.github.io/jq/)_
 
 See also [Importing JSON into PostgreSQL using COPY](https://konbert.com/blog/import-json-into-postgres-using-copy)
 
+### MCP server
+
+The [mcp](./mcp) directory holds an [MCP](https://modelcontextprotocol.io) server so AI assistants (Claude Code, Claude Desktop and other MCP clients) can search exercises by name, muscle, equipment and level, read their instructions and find substitutes. It runs over stdio or Streamable HTTP; see [mcp/README.md](./mcp/README.md) to build and register it.
+
 ### Browsable frontend
 
 <img src="./site/public/screenshot.png" alt="Screenshot of browsable frontend" width="500">

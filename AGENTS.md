@@ -48,9 +48,22 @@ How the site uses the data:
 - `vite.config.js` reads `VITE_BASE_DIR` for the base path (CI sets it to the repo name for GitHub Pages).
 - The Cypress e2e test depends on the dataset's contents: the first exercise is "3/4 Sit-Up", and searching "bench press chains" returns "Bench Press with Chains" first. Renaming or reordering exercises can break it.
 
+## MCP server (`mcp/`, run commands from that directory)
+
+```sh
+npm install
+npm run build        # copies ../dist/exercises.json and ../schema.json into mcp/data/ (gitignored), then tsc
+npm test             # vitest: catalog unit tests + end-to-end over memory, HTTP and stdio (stdio uses dist/, so build first)
+npm run start:http   # Streamable HTTP at http://127.0.0.1:3000/mcp
+```
+
+- TypeScript on the MCP SDK v2 (`@modelcontextprotocol/server`, `@modelcontextprotocol/node`; the v1 `@modelcontextprotocol/sdk` package is a different API).
+- `src/catalog.ts`: pure search/filter/substitute logic, no MCP. `src/server.ts`: tool registration (zod schemas built from the `schema.json` enums). `src/index.ts`: stdio by default, `--http` for stateless Streamable HTTP with Host/Origin guards.
+- The server bundles a copy of the data: after changing exercises, rebuild `dist/exercises.json` first, then `npm run build` here.
+
 ## CI / release (`.github/workflows/`)
 
-- `ci.yaml` (push/PR to main): schema lint, spellcheck, check that `dist/exercises.json` is up to date, `make formats`, Cypress e2e, then deploy the site to GitHub Pages (main only).
+- `ci.yaml` (push/PR to main): schema lint, spellcheck, check that `dist/exercises.json` is up to date, `make formats`, MCP server build + tests, Cypress e2e, then deploy the site to GitHub Pages (main only).
 - `release.yaml`: pushing a `v*` tag runs CI, then creates a GitHub release with the JSON, NDJSON, CSV, SQLite and Parquet files attached (consumers pin via jsDelivr `@<tag>`).
 - `kaggle.yaml`: manual dispatch; publishes to Kaggle using `kaggle/dataset-metadata.json`. Other files in `kaggle/` are gitignored.
 

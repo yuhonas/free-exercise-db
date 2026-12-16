@@ -24,7 +24,7 @@ Order: do 1 now → 2 + 3 + 4 make up the v2 release → 5 and 6 in parallel →
 - [ ] PyPI package
 - [x] SQLite / CSV / Parquet attached to releases
 - [ ] Hugging Face dataset (Kaggle already done)
-- [ ] MCP server ("exercise data for agents"), listed in MCP directories
+- [ ] MCP server ("exercise data for agents"), listed in MCP directories (server built in `mcp/`; still to publish on npm and list)
 
 ## 6. Multilingual instructions
 - [ ] Add a `translations` field to the schema
