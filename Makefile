@@ -32,7 +32,7 @@ dist/exercises.nd.json: $(sources)
 		#
 	  # https://konbert.com/blog/import-json-into-postgres-using-copy
 		# https://www.postgresql.org/docs/current/sql-copy.html
-		jq -s '.[]' $^ > $@
+		jq -c '.' $^ > $@
 # CSV and SQLite keep the list fields as JSON text, Parquet as native lists
 # Parquet requires duckdb (make install)
 dist/exercises.csv dist/exercises.sqlite dist/exercises.parquet: dist/exercises.json scripts/export_formats.py
