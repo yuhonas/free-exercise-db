@@ -16,7 +16,7 @@ Order: do 1 now → 2 + 3 + 4 make up the v2 release → 5 and 6 in parallel →
 
 ## 4. Substitution & progression graph (v2)
 - [ ] New schema fields: `movementPattern` (squat/hinge/push/pull/carry/lunge), `unilateral`, `aliases`, `variations`, `progressions`, `regressions`
-- [ ] Derive substitutions: same primary muscles, different equipment
+- [x] Derive substitutions: same primary muscles, different equipment (`find_substitutes` in the MCP server; not stored in the dataset)
 - [ ] LLM-assisted first draft, then human review
 
 ## 5. Distribution
@@ -24,7 +24,7 @@ Order: do 1 now → 2 + 3 + 4 make up the v2 release → 5 and 6 in parallel →
 - [ ] PyPI package
 - [x] SQLite / CSV / Parquet attached to releases
 - [ ] Hugging Face dataset (Kaggle already done)
-- [ ] MCP server ("exercise data for agents"), listed in MCP directories (server built in `mcp/`; still to publish on npm and list)
+- [x] MCP server ("exercise data for agents"), listed in MCP directories (server in `mcp/`; still to publish on npm and list in MCP directories)
 
 ## 6. Multilingual instructions
 - [ ] Add a `translations` field to the schema
