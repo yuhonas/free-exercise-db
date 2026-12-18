@@ -1201,16 +1201,16 @@
     "mechanic": "compound",
     "equipment": "barbell",
     "primaryMuscles": [
-      "lower back"
+      "glutes",
+      "hamstrings",
+      "quadriceps"
     ],
     "secondaryMuscles": [
       "calves",
       "forearms",
-      "glutes",
-      "hamstrings",
       "lats",
+      "lower back",
       "middle back",
-      "quadriceps",
       "traps"
     ],
     "instructions": [
