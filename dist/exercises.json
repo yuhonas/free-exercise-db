@@ -17355,7 +17355,12 @@
     "secondaryMuscles": [
       "shoulders"
     ],
-    "instructions": [],
+    "instructions": [
+      "Lie on one side with the legs extended and the feet stacked or staggered for balance.",
+      "Place the lower forearm on the floor with the elbow beneath the shoulder.",
+      "Lift the hips until the body forms a straight line, then hold without letting the hips sag or the trunk rotate.",
+      "Lower the hips with control and repeat on the other side."
+    ],
     "category": "strength",
     "images": [
       "Side_Bridge/0.jpg",
