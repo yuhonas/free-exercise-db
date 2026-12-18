@@ -5,7 +5,7 @@ Open Public Domain Exercise Dataset in `JSON` format, 800+ exercises with a brow
 ### License & Attribution
 
 * **Exercise Data (JSON):** Released into the public domain under [The Unlicense](LICENSE), adapted and re-worked from the upstream project [wrkout/exercises.json](https://github.com/wrkout/exercises.json).
-* **Exercise Images:** These images were originally sourced from an upstream project Do not assume they are public domain; review copyright ownership before using them in commercial or public-facing projects, for more context or to contribute see the open issue at https://github.com/yuhonas/free-exercise-db/issues/13
+* **Exercise Images:** The Unlicense covers the JSON data only, not the images. The images come from the upstream project [wrkout/exercises.json](https://github.com/wrkout/exercises.json), whose [CONTRIBUTING.md](https://github.com/wrkout/exercises.json/blob/master/CONTRIBUTING.md) states they were "scrapped off the internet", that the author does not own their copyright, and advises against using them in commercial projects. Do not assume they are public domain; review copyright ownership before using them in commercial or public-facing projects. For more context or to contribute, see the open issue at https://github.com/yuhonas/free-exercise-db/issues/13
 
 ### Why?
 
@@ -50,7 +50,15 @@ You can check the repo out and use the `JSON` files and images locally
 
 #### Releases
 
-Versioned builds of `exercises.json` and `exercises.nd.json` are attached to each [GitHub release](https://github.com/yuhonas/free-exercise-db/releases), so you can pin to a fixed version of the data
+Versioned builds are attached to each [GitHub release](https://github.com/yuhonas/free-exercise-db/releases), so you can pin to a fixed version of the data:
+
+* `exercises.json`: a single array of all exercises
+* `exercises.nd.json`: newline delimited JSON, eg. for PostgreSQL `COPY`
+* `exercises.csv`: one row per exercise; list fields (muscles, instructions, images) are JSON text
+* `exercises.sqlite`: an `exercises` table keyed by `id`; list fields are JSON text, query them with `json_each`
+* `exercises.parquet`: list fields are native lists
+
+To build them locally run `make install` then `make formats`
 
 Each release can also be served from the [jsDelivr](https://www.jsdelivr.com/) CDN (amongst others), for production (swap `v1.0.0` for any release tag), e.g. [https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json](https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json)
 
@@ -85,6 +93,10 @@ make dist/exercises.nd.json
 _Note: requires [jq](https://stedolan.github.io/jq/)_
 
 See also [Importing JSON into PostgreSQL using COPY](https://konbert.com/blog/import-json-into-postgres-using-copy)
+
+### MCP server
+
+The [mcp](./mcp) directory holds an [MCP](https://modelcontextprotocol.io) server so AI assistants (Claude Code, Claude Desktop and other MCP clients) can search exercises by name, muscle, equipment and level, read their instructions and find substitutes. It runs over stdio or Streamable HTTP; see [mcp/README.md](./mcp/README.md) to build and register it.
 
 ### Browsable frontend
 

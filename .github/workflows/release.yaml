@@ -24,9 +24,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       # dist/exercises.json is already verified up to date by ci.yaml
-      - name: Build newline delimited JSON
-        run: make dist/exercises.nd.json
+      - name: Build release formats (NDJSON, CSV, SQLite, Parquet)
+        run: |
+          pip install duckdb
+          make formats
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/exercises.json dist/exercises.nd.json --generate-notes
+        run: gh release create "$GITHUB_REF_NAME" dist/exercises.json dist/exercises.nd.json dist/exercises.csv dist/exercises.sqlite dist/exercises.parquet --generate-notes
