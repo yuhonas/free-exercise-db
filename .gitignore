@@ -3,3 +3,7 @@
 # data files copied in for Kaggle uploads
 kaggle/*
 !kaggle/dataset-metadata.json
+
+# release formats built by `make formats`, only exercises.json is committed
+dist/*
+!dist/exercises.json
