@@ -39,6 +39,9 @@ jobs:
           mv dist/exercises{,.original}.json
           make dist/exercises.json
           diff -q dist/exercises{,.original}.json
+      # catch a broken export here rather than when a release is tagged
+      - name: Build release formats (NDJSON, CSV, Parquet, SQLite, XLSX)
+        run: make formats
   test:
     runs-on: ubuntu-22.04
     steps:

@@ -22,7 +22,7 @@ Order: do 1 now → 2 + 3 + 4 make up the v2 release → 5 and 6 in parallel →
 ## 5. Distribution
 - [ ] npm package with TS types generated from `schema.json`
 - [ ] PyPI package
-- [ ] SQLite / CSV / Parquet attached to releases
+- [x] SQLite / CSV / Parquet attached to releases
 - [ ] Hugging Face dataset (Kaggle already done)
 - [ ] MCP server ("exercise data for agents"), listed in MCP directories
 
