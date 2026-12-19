@@ -1,4 +1,4 @@
-.PHONY: lint check_dupes check_missing_images spellcheck install
+.PHONY: lint check_dupes check_missing_images check_ndjson spellcheck install
 
 sources := $(sort $(wildcard ./exercises/**.json))
 
@@ -20,6 +20,12 @@ spellcheck:
 		@out=$$(for f in $(sources); do \
 			jq -r '.name, .instructions[]' $$f | hunspell -d en_US -p .hunspell_wordlist -l | sort -u | sed "s|^|$$f: |"; \
 		done); echo "$$out"; test -z "$$out"
+# fail unless dist/exercises.nd.json is one valid JSON exercise per line
+# jq -R reads each line as raw text, fromjson rejects partial/multiple values;
+# the line count catches blank lines and missing/extra exercises
+check_ndjson: dist/exercises.nd.json
+		jq -R 'fromjson' $< > /dev/null
+		test $$(wc -l < $<) -eq $(words $(sources))
 install:
 		pip install check-jsonschema
 dist/exercises.json: $(sources)
