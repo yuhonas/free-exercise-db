@@ -3,7 +3,7 @@
 Order: do 1 now → 2 + 3 + 4 make up the v2 release → 5 and 6 in parallel → 7 (launch) once, after v2 is out.
 
 ## 1. Image provenance honesty (now)
-- [ ] Update the README: Unlicense covers the JSON only. Say the images come from upstream, which states they were "scrapped off the internet" and advises against commercial use ([wrkout CONTRIBUTING.md](https://github.com/wrkout/exercises.json/blob/master/CONTRIBUTING.md))
+- [x] Update the README: Unlicense covers the JSON only. Say the images come from upstream, which states they were "scrapped off the internet" and advises against commercial use ([wrkout CONTRIBUTING.md](https://github.com/wrkout/exercises.json/blob/master/CONTRIBUTING.md))
 
 ## 2. Genuinely CC0 media (v2 headline)
 - [ ] Choose one consistent style (illustrated or 3D mannequin)
@@ -22,7 +22,7 @@ Order: do 1 now → 2 + 3 + 4 make up the v2 release → 5 and 6 in parallel →
 ## 5. Distribution
 - [ ] npm package with TS types generated from `schema.json`
 - [ ] PyPI package
-- [ ] SQLite / CSV / Parquet attached to releases
+- [x] SQLite / CSV / Parquet attached to releases
 - [ ] Hugging Face dataset (Kaggle already done)
 - [ ] MCP server ("exercise data for agents"), listed in MCP directories
 
