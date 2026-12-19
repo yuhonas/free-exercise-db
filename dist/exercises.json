@@ -13054,7 +13054,11 @@
       "lower back",
       "shoulders"
     ],
-    "instructions": [],
+    "instructions": [
+      "Stand with feet about shoulder-width apart and place a kettlebell on the floor slightly ahead of you. Hinge at the hips, keep your back neutral, and grasp the handle with one hand.",
+      "Hike the kettlebell back between your legs, then drive through your feet and extend your hips to send it forward. Keep the working arm long and let the bell rise to about chest height without lifting it with your shoulder.",
+      "As the bell falls, hinge at the hips and guide it back between your legs. Repeat with control, then switch hands after the set."
+    ],
     "category": "strength",
     "images": [
       "One-Arm_Kettlebell_Swings/0.jpg",
@@ -17351,7 +17355,12 @@
     "secondaryMuscles": [
       "shoulders"
     ],
-    "instructions": [],
+    "instructions": [
+      "Lie on one side with the legs extended and the feet stacked or staggered for balance.",
+      "Place the lower forearm on the floor with the elbow beneath the shoulder.",
+      "Lift the hips until the body forms a straight line, then hold without letting the hips sag or the trunk rotate.",
+      "Lower the hips with control and repeat on the other side."
+    ],
     "category": "strength",
     "images": [
       "Side_Bridge/0.jpg",
@@ -18809,7 +18818,6 @@
     "secondaryMuscles": [
       "forearms",
       "glutes",
-      "hamstrings",
       "lower back",
       "quadriceps",
       "traps"
