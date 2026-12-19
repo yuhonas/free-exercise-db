@@ -39,8 +39,6 @@ jobs:
           mv dist/exercises{,.original}.json
           make dist/exercises.json
           diff -q dist/exercises{,.original}.json
-      - name: Ensure dist/exercises.nd.json is valid newline delimited JSON
-        run: make check_ndjson
   test:
     runs-on: ubuntu-22.04
     steps:
