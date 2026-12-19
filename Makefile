@@ -1,4 +1,4 @@
-.PHONY: lint check_dupes check_missing_images spellcheck install
+.PHONY: lint check_dupes check_missing_images check_semver test_semver spellcheck install
 
 sources := $(sort $(wildcard ./exercises/**.json))
 
@@ -20,6 +20,12 @@ spellcheck:
 		@out=$$(for f in $(sources); do \
 			jq -r '.name, .instructions[]' $$f | hunspell -d en_US -p .hunspell_wordlist -l | sort -u | sed "s|^|$$f: |"; \
 		done); echo "$$out"; test -z "$$out"
+# print the minimum semver bump since the latest v* tag; with TAG=vX.Y.Z also
+# fail if that tag is too small a bump (rules in scripts/semver_bump.sh)
+check_semver:
+		@scripts/check_semver.sh $(TAG)
+test_semver:
+		@scripts/semver_bump_test.sh
 install:
 		pip install check-jsonschema
 dist/exercises.json: $(sources)

@@ -26,6 +26,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # full history and tags, for check_semver to compare against the last release
+          fetch-depth: 0
       - name: Install linting dependencies
         run: make install
       - name: Lint JSON to ensure it conforms with schema
@@ -39,6 +42,13 @@ jobs:
           mv dist/exercises{,.original}.json
           make dist/exercises.json
           diff -q dist/exercises{,.original}.json
+      - name: Report the minimum release bump for these changes
+        # on a release tag, release.yaml checks the tag itself instead
+        if: github.ref_type != 'tag'
+        shell: bash
+        run: |
+          make test_semver
+          make check_semver | tee -a "$GITHUB_STEP_SUMMARY"
   test:
     runs-on: ubuntu-22.04
     steps:

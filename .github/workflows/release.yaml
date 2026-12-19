@@ -23,6 +23,12 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # full history and tags, to compare against the previous release
+          fetch-depth: 0
+      - name: Ensure the tag is a big enough semver bump for the data changes
+        run: make check_semver TAG="$GITHUB_REF_NAME" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
       # dist/exercises.json is already verified up to date by ci.yaml
       - name: Build newline delimited JSON
         run: make dist/exercises.nd.json

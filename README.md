@@ -68,6 +68,21 @@ To lint all the `JSON` files against the [schema.json](./schema.json) use
 make lint
 ```
 
+#### Versioning
+Releases follow [semver](https://semver.org/), judged from the side of someone using the data. To see the minimum release bump the changes since the last `v*` tag need, use
+
+```sh
+make check_semver
+```
+
+| Bump | When |
+|---|---|
+| Major | An exercise `id` removed or renamed, a field dropped, a field's type changed, or an allowed value removed that exercises used |
+| Minor | New exercises, new fields or new allowed values |
+| Patch | Any other correction (names, categories, muscles, instructions) |
+
+CI reports this on every pull request, and a release fails if its tag is too small a bump over the previous one. _Note: requires [jq](https://stedolan.github.io/jq/)_
+
 #### Combining into a single JSON file
 If you make changes to any of the exercises or add new ones, to recombine all single `JSON` files into a single `JSON` containing an array of objects using the following make task
 
