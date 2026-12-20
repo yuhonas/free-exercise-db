@@ -52,6 +52,22 @@ You can check the repo out and use the `JSON` files and images locally
 
 Versioned builds of `exercises.json` and `exercises.nd.json` are attached to each [GitHub release](https://github.com/yuhonas/free-exercise-db/releases), so you can pin to a fixed version of the data
 
+Each release also attaches the data in other formats, built with [flatterer](https://flatterer.opendata.coop):
+
+| File | Contents |
+|---|---|
+| `exercises.sqlite` | SQLite database |
+| `exercises.xlsx` | Excel workbook, one sheet per table |
+| `exercises-datapackage.zip` | CSV and Parquet files plus a [Frictionless](https://frictionlessdata.io/) `datapackage.json` describing every table and field |
+
+Every format has an `exercises` table plus one table per list field (`primaryMuscles`, `secondaryMuscles`, `instructions`, `images`), linked back by `exercises_id`. Rows keep the original list order, e.g. in SQLite:
+
+```sql
+SELECT value FROM instructions WHERE exercises_id = 'Barbell_Deadlift' ORDER BY rowid;
+```
+
+To build them locally run `make install` then `make formats`
+
 Each release can also be served from the [jsDelivr](https://www.jsdelivr.com/) CDN (amongst others), for production (swap `v1.0.0` for any release tag), e.g. [https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json](https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@v1.0.0/dist/exercises.json)
 
 #### Alternatively (for development)

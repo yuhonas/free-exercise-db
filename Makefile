@@ -1,4 +1,4 @@
-.PHONY: lint check_dupes check_missing_images spellcheck install
+.PHONY: lint check_dupes check_missing_images spellcheck install formats
 
 sources := $(sort $(wildcard ./exercises/**.json))
 
@@ -21,7 +21,7 @@ spellcheck:
 			jq -r '.name, .instructions[]' $$f | hunspell -d en_US -p .hunspell_wordlist -l | sort -u | sed "s|^|$$f: |"; \
 		done); echo "$$out"; test -z "$$out"
 install:
-		pip install check-jsonschema
+		pip install check-jsonschema flatterer==0.25.0
 dist/exercises.json: $(sources)
 		# requires jq
 		# brew install jq (for macos)
@@ -33,8 +33,13 @@ dist/exercises.nd.json: $(sources)
 	  # https://konbert.com/blog/import-json-into-postgres-using-copy
 		# https://www.postgresql.org/docs/current/sql-copy.html
 		jq -c '.' $^ > $@
-dist/exercises.csv: dist/exercises.json
-		# output to csv format
-		# requires in2csv which is part of
-		# https://csvkit.readthedocs.io/
-		in2csv ./dist/exercises.json > $@
+# CSV, Parquet, SQLite and XLSX for releases, built by flatterer (https://flatterer.opendata.coop, make install)
+# each list field becomes its own table: exercises_id links rows back, _link keeps item order
+# --arrays-new-table is required, otherwise flatterer comma-joins lists and instructions contain commas
+formats: dist/exercises.nd.json dist/exercises.json schema.json
+		flatterer --force --xlsx --sqlite --parquet --arrays-new-table --pushdown id \
+			--main-table-name exercises --schema schema.json dist/exercises.json dist/flat
+		cp dist/flat/sqlite.db dist/exercises.sqlite
+		cp dist/flat/output.xlsx dist/exercises.xlsx
+		rm -f dist/exercises-datapackage.zip
+		cd dist/flat && zip -qr ../exercises-datapackage.zip datapackage.json csv parquet
