@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@rushstack/eslint-patch": "^1.2.0",
-    "@vitejs/plugin-vue": "^4.0.0",
+    "@vitejs/plugin-vue": "^5.2.0",
     "@vue/eslint-config-prettier": "^7.1.0",
     "@vue/test-utils": "^2.3.0",
     "autoprefixer": "^10.4.14",
@@ -32,7 +32,7 @@
     "prettier": "^2.8.4",
     "start-server-and-test": "^2.1.5",
     "tailwindcss": "^3.3.1",
-    "vite": "^4.1.4",
-    "vitest": "^0.29.1"
+    "vite": "^6.4.0",
+    "vitest": "^5.1.2"
   }
 }
