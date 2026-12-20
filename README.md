@@ -100,6 +100,13 @@ make dist/exercises.nd.json
 ```
 _Note: requires [jq](https://stedolan.github.io/jq/)_
 
+Each line is one exercise. Load it with `COPY` in CSV mode, using quote and delimiter characters that never appear in the data, so the backslash escapes inside the JSON (eg. `\"`) reach PostgreSQL unchanged; plain text-format `COPY` strips them and fails
+
+```sql
+CREATE TABLE exercises (data jsonb);
+\copy exercises FROM 'dist/exercises.nd.json' CSV QUOTE e'\x01' DELIMITER e'\x02'
+```
+
 See also [Importing JSON into PostgreSQL using COPY](https://konbert.com/blog/import-json-into-postgres-using-copy)
 
 ### Browsable frontend
