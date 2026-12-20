@@ -2,8 +2,8 @@
   "name": "Windmills",
   "force": "pull",
   "level": "intermediate",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "compound",
+  "equipment": "body only",
   "primaryMuscles": [
     "abductors"
   ],

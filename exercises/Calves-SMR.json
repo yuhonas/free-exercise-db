@@ -2,7 +2,7 @@
   "name": "Calves-SMR",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "foam roll",
   "primaryMuscles": [
     "calves"

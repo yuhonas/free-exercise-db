@@ -2,8 +2,8 @@
   "name": "World's Greatest Stretch",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "compound",
+  "equipment": "body only",
   "primaryMuscles": [
     "hamstrings"
   ],

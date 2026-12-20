@@ -1,6 +1,6 @@
 {
   "name": "Band Assisted Pull-Up",
-  "force": null,
+  "force": "pull",
   "level": "beginner",
   "mechanic": "compound",
   "equipment": "other",

@@ -2,8 +2,8 @@
   "name": "Seated Hamstring",
   "force": "static",
   "level": "expert",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "isolation",
+  "equipment": "body only",
   "primaryMuscles": [
     "hamstrings"
   ],

@@ -1,9 +1,9 @@
 {
   "name": "Linear Acceleration Wall Drill",
-  "force": null,
+  "force": "push",
   "level": "beginner",
   "mechanic": "compound",
-  "equipment": null,
+  "equipment": "body only",
   "primaryMuscles": [
     "hamstrings"
   ],

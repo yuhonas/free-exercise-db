@@ -27,7 +27,7 @@
     "name": "90/90 Hamstring",
     "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
@@ -122,8 +122,8 @@
     "name": "Adductor/Groin",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "adductors"
     ],
@@ -197,7 +197,7 @@
     "name": "All Fours Quad Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -299,7 +299,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -313,7 +313,7 @@
     "instructions": [
       "Assume a comfortable stance with one foot slightly in front of the other.",
       "Begin by pushing off with the front leg, driving the opposite knee forward and as high as possible before landing. Attempt to cover as much distance to each side with each bound.",
-      "It may help to use a line on the ground to guage distance from side to side.",
+      "It may help to use a line on the ground to gauge distance from side to side.",
       "Repeat the sequence with the other leg."
     ],
     "category": "plyometrics",
@@ -510,7 +510,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -531,8 +531,8 @@
     "name": "Ankle On The Knee",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "glutes"
     ],
@@ -553,7 +553,7 @@
     "name": "Anterior Tibialis-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "calves"
@@ -598,11 +598,33 @@
     "id": "Anti-Gravity_Press"
   },
   {
+    "name": "Aqua Jogging",
+    "force": "push",
+    "level": "beginner",
+    "mechanic": "compound",
+    "equipment": "other",
+    "primaryMuscles": [
+      "quadriceps"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "calves"
+    ],
+    "instructions": [
+      "Wearing a flotation belt if needed, position yourself upright in deep water so your feet do not touch the bottom. Drive your knees up and pump your arms as if running, without any actual ground contact.",
+      "Maintain an upright posture and a steady cadence, using the water's resistance in place of impact. This makes aqua jogging a popular low-impact option for injury rehabilitation and cross-training.",
+      "A 150 lb person will burn about 300 calories aqua jogging at a moderate effort for 30 minutes, with far less joint stress than running on land."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Aqua_Jogging"
+  },
+  {
     "name": "Arm Circles",
     "force": "push",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -844,7 +866,7 @@
   },
   {
     "name": "Balance Board",
-    "force": null,
+    "force": "static",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "other",
@@ -896,7 +918,7 @@
   },
   {
     "name": "Band Assisted Pull-Up",
-    "force": null,
+    "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "other",
@@ -1179,16 +1201,16 @@
     "mechanic": "compound",
     "equipment": "barbell",
     "primaryMuscles": [
-      "lower back"
+      "glutes",
+      "hamstrings",
+      "quadriceps"
     ],
     "secondaryMuscles": [
       "calves",
       "forearms",
-      "glutes",
-      "hamstrings",
       "lats",
+      "lower back",
       "middle back",
-      "quadriceps",
       "traps"
     ],
     "instructions": [
@@ -1408,7 +1430,7 @@
     "instructions": [
       "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack just below shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
       "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
-      "Step away from the rack and step forward with your right leg and squat down through your hips, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: Do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. li>",
+      "Step away from the rack and step forward with your right leg and squat down through your hips, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: Do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint.",
       "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
       "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
     ],
@@ -1701,8 +1723,7 @@
     "secondaryMuscles": [
       "calves",
       "glutes",
-      "hamstrings",
-      "quadriceps"
+      "hamstrings"
     ],
     "instructions": [
       "Stand up straight while holding a barbell placed on the back of your shoulders (slightly below the neck) and stand upright behind an elevated platform (such as the one used for spotting behind a flat bench). This is your starting position.",
@@ -2288,9 +2309,9 @@
   },
   {
     "name": "Bicycling",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -2312,9 +2333,9 @@
   },
   {
     "name": "Bicycling, Stationary",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -2496,7 +2517,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -2745,7 +2766,7 @@
     "name": "Brachialis-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "biceps"
@@ -2791,9 +2812,9 @@
   },
   {
     "name": "Burpees",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -2902,7 +2923,7 @@
     "instructions": [
       "Adjust the weight to an appropriate amount and be seated, grasping the handles. Your upper arms should be about 45 degrees to the body, with your head and chest up. The elbows should be bent to about 90 degrees. This will be your starting position.",
       "Begin by extending through the elbow, pressing the handles together straight in front of you. Keep your shoulder blades retracted as you execute the movement.",
-      "After pausing at full extension, return to th starting position, keeping tension on the cables.",
+      "After pausing at full extension, return to the starting position, keeping tension on the cables.",
       "You can also execute this movement with your back off the pad, at an incline or decline, or alternate hands."
     ],
     "category": "strength",
@@ -3023,7 +3044,7 @@
     "mechanic": "isolation",
     "equipment": "cable",
     "primaryMuscles": [
-      "quadriceps"
+      "adductors"
     ],
     "secondaryMuscles": [],
     "instructions": [
@@ -3031,7 +3052,7 @@
       "Attach the ankle cuff to the cable and also to the ankle of the leg that is next to the pulley.",
       "Now step out and away from the stack with a wide stance and grasp the bar of the pulley system.",
       "Stand on the foot that does not have the ankle cuff (the far foot) and allow the leg with the cuff to be pulled towards the low pulley. This will be your starting position.",
-      "Now perform the movement by moving the leg with the ankle cuff in front of the far leg by using the inner thighs to abduct the hip. Breathe out during this portion of the movement.",
+      "Move the cuffed leg across the front of the standing leg by drawing it toward the body's midline with the inner thigh muscles. Breathe out during this movement.",
       "Slowly return to the starting position as you breathe in.",
       "Repeat for the recommended amount of repetitions and then repeat the same movement with the opposite leg."
     ],
@@ -3615,7 +3636,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -3637,7 +3658,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -3658,7 +3679,7 @@
     "name": "Calves-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "calves"
@@ -3731,10 +3752,10 @@
   },
   {
     "name": "Carioca Quick Step",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "adductors"
     ],
@@ -3762,8 +3783,8 @@
     "name": "Cat Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -3886,7 +3907,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "other",
     "primaryMuscles": [
       "lats"
     ],
@@ -3938,7 +3959,7 @@
     "name": "Chair Upper Body Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "shoulders"
@@ -4113,8 +4134,8 @@
     "name": "Child's Pose",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -4166,8 +4187,8 @@
     "name": "Chin To Chest Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "neck"
     ],
@@ -4697,7 +4718,7 @@
   },
   {
     "name": "Conan's Wheel",
-    "force": null,
+    "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
     "equipment": "other",
@@ -4714,7 +4735,7 @@
       "traps"
     ],
     "instructions": [
-      "With the weight loaded, take a zurcher hold on the end of the implement. Place the bar in the crook of the elbow and hold onto your wrist. Try to keep the weight off of the forearms.",
+      "With the weight loaded, take a Zercher hold on the end of the implement. Place the bar in the crook of the elbow and hold onto your wrist. Try to keep the weight off of the forearms.",
       "Begin by lifting the weight from the ground. Keep a tight, upright posture as you being to walk, taking short, fast steps. Look up and away as you turn in a circle. Do not hold your breath during the event. Continue walking until you complete one or more complete turns."
     ],
     "category": "strongman",
@@ -4739,8 +4760,8 @@
     "instructions": [
       "Sit down on a flat bench with one dumbbell in front of you between your legs. Your legs should be spread with your knees bent and feet on the floor.",
       "Use your right arm to pick the dumbbell up. Place the back of your right upper arm on the top of your inner right thigh. Rotate the palm of your hand until it is facing forward away from your thigh. Tip: Your arm should be extended and the dumbbell should be above the floor. This will be your starting position.",
-      "While holding the upper arm stationary, curl the weights forward while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Tip: At the top of the movement make sure that the little finger of your arm is higher than your thumb. This guarantees a good contraction. Hold the contracted position for a second as you squeeze the biceps.",
-      "Slowly begin to bring the dumbbells back to starting position as your breathe in. Caution: Avoid swinging motions at any time.",
+      "Keep your upper arm against your inner thigh and curl the dumbbell toward your shoulder without swinging your torso. Pause briefly at the top.",
+      "Lower the dumbbell with control to the starting position.",
       "Repeat for the recommended amount of repetitions. Then repeat the movement with the left arm."
     ],
     "category": "strength",
@@ -4831,8 +4852,8 @@
     "name": "Crossover Reverse Lunge",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -4907,7 +4928,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": "body only",
+    "equipment": "exercise ball",
     "primaryMuscles": [
       "abdominals"
     ],
@@ -4983,8 +5004,8 @@
     "name": "Dancer's Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -5302,7 +5323,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "chest"
     ],
@@ -5638,7 +5659,7 @@
     "instructions": [
       "Place two kettlebells behind your feet. Bend your knees and sit back to pick up the kettlebells.",
       "Swing the kettlebells between your legs forcefully and reverse the direction.",
-      "Drive through with your hips and lock the ketttlebells overhead in one uninterrupted motion."
+      "Drive through with your hips and lock the kettlebells overhead in one uninterrupted motion."
     ],
     "category": "strength",
     "images": [
@@ -5651,7 +5672,7 @@
     "name": "Double Kettlebell Windmill",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "kettlebells",
     "primaryMuscles": [
       "abdominals"
@@ -5903,7 +5924,7 @@
     "instructions": [
       "Begin standing with a dumbbell in each hand with your feet shoulder width apart.",
       "Lower the weights to the floor by flexing at the hips and knees, pushing your hips back until the dumbbells reach the floor. This will be your starting position.",
-      "To initiate the movement, violently jump upward by extending the hips, knees, and ankles to acclerate the weights upward. Maintaining a neutral grip on the dumbbells, keep the arms straight until full extension is reached.",
+      "To initiate the movement, violently jump upward by extending the hips, knees, and ankles to accelerate the weights upward. Maintaining a neutral grip on the dumbbells, keep the arms straight until full extension is reached.",
       "After full extension, rebend the hips and knees to receive the weight in a squat position. Allow the arms to bend, guiding the dumbbells to your shoulders.",
       "Upon receiving the weight in the squat position, extend the hips and knees to finish in a standing position with the weights on your shoulders."
     ],
@@ -6561,8 +6582,8 @@
     "name": "Dynamic Back Stretch",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "lats"
     ],
@@ -6582,8 +6603,8 @@
     "name": "Dynamic Chest Stretch",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "chest"
     ],
@@ -6655,7 +6676,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -6701,7 +6722,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "chest"
     ],
@@ -6777,9 +6798,9 @@
   },
   {
     "name": "Elliptical Trainer",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -6968,9 +6989,9 @@
   },
   {
     "name": "Fan Bike",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -6992,7 +7013,7 @@
   },
   {
     "name": "Farmer's Walk",
-    "force": null,
+    "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
     "equipment": "other",
@@ -7173,7 +7194,7 @@
     "force": "pull",
     "level": "intermediate",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -7275,7 +7296,7 @@
     "name": "Foot-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "calves"
@@ -7382,7 +7403,7 @@
     "force": "push",
     "level": "intermediate",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -7395,7 +7416,7 @@
       "Stand with your hands behind your head, and squat down keeping your torso upright and your head up. This will be your starting position.",
       "Jump forward several feet, avoiding jumping unnecessarily high. As your feet contact the ground, absorb the impact through your legs, and jump again. Repeat this action 5-10 times."
     ],
-    "category": "stretching",
+    "category": "plyometrics",
     "images": [
       "Frog_Hops/0.jpg",
       "Frog_Hops/1.jpg"
@@ -7620,7 +7641,7 @@
     "name": "Front Leg Raises",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
@@ -7976,7 +7997,7 @@
     "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "adductors"
     ],
@@ -8125,7 +8146,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "other",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -8572,8 +8593,8 @@
     "name": "Hug Knees To Chest",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -8680,7 +8701,7 @@
     "name": "IT Band and Glute Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "abductors"
@@ -8721,7 +8742,7 @@
   },
   {
     "name": "Inchworm",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "body only",
@@ -9010,7 +9031,7 @@
   },
   {
     "name": "Incline Inner Biceps Curl",
-    "force": null,
+    "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
     "equipment": "dumbbell",
@@ -9238,7 +9259,7 @@
   },
   {
     "name": "Internal Rotation with Band",
-    "force": null,
+    "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
     "equipment": "bands",
@@ -9265,7 +9286,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "other",
     "primaryMuscles": [
       "middle back"
     ],
@@ -9342,7 +9363,7 @@
     "force": "pull",
     "level": "intermediate",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -9350,7 +9371,7 @@
     "instructions": [
       "Lie face down on the floor, with your arms extended out to your side, palms pressed to the floor. This will be your starting position.",
       "To begin, flex one knee and bring that leg across the back of your body, attempting to touch it to the ground near the opposite hand.",
-      "Promptly return the leg to the starting postion, and quickly repeat with the other leg. Continue alternating for 10-20 repetitions."
+      "Promptly return the leg to the starting position, and quickly repeat with the other leg. Continue alternating for 10-20 repetitions."
     ],
     "category": "stretching",
     "images": [
@@ -9619,9 +9640,9 @@
   },
   {
     "name": "Jogging, Treadmill",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -9643,9 +9664,9 @@
   },
   {
     "name": "Jumping Jacks",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -9753,7 +9774,7 @@
     "name": "Kettlebell Figure 8",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "kettlebells",
     "primaryMuscles": [
       "abdominals"
@@ -9776,7 +9797,7 @@
   {
     "id": "Kettlebell_Halo",
     "name": "Kettlebell Halo",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "kettlebells",
@@ -10165,6 +10186,28 @@
     "id": "Kettlebell_Windmill"
   },
   {
+    "name": "Kickboard Swimming",
+    "force": "push",
+    "level": "beginner",
+    "mechanic": "compound",
+    "equipment": "other",
+    "primaryMuscles": [
+      "quadriceps"
+    ],
+    "secondaryMuscles": [
+      "calves",
+      "glutes"
+    ],
+    "instructions": [
+      "Hold a kickboard out in front of you with both hands and extend your arms while floating face down in the water. Keep your body flat and horizontal.",
+      "Kick continuously from the hips with relatively straight legs and a loose ankle, moving through the water using leg power alone. Keep your face in the water and lift your head only to breathe.",
+      "Kickboard sets isolate the legs and are commonly used for cardio conditioning and technique work. A 150 lb person will burn around 250 calories kicking with a board for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Kickboard_Swimming"
+  },
+  {
     "name": "Kipping Muscle Up",
     "force": "pull",
     "level": "intermediate",
@@ -10200,8 +10243,8 @@
     "name": "Knee Across The Body",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "glutes"
     ],
@@ -10301,8 +10344,8 @@
     "name": "Kneeling Arm Drill",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -10381,7 +10424,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "forearms"
     ],
@@ -10427,7 +10470,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -10731,7 +10774,7 @@
     ],
     "instructions": [
       "Lie on the floor with one kettlebell in place on your chest, holding it by the handle. Extend leg on working side over leg on non-working side.Your free arm can be extended out to your side for support.",
-      "Press the kettlebll into a locked out position.",
+      "Press the kettlebell into a locked out position.",
       "Lower the weight until the elbow touches the ground, keeping the kettlebell above the elbow. Repeat for the desired number of repetitions."
     ],
     "category": "strength",
@@ -10746,7 +10789,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -11068,7 +11111,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -11079,7 +11122,7 @@
     "instructions": [
       "This drill helps you accelerate as quickly as possible into a sprint from a dead stop. It helps to use a line to start from. Begin with two feet on the line. Place your left foot with the toe next to your right ankle. Place your right foot 4-6 inches behind the left.",
       "Place your right hand onto the line, and thing bring your nose close to your left knee.",
-      "Squat down as you lean foward, your head being lower than your hips and your weight loaded onto the left leg. This will be your starting position.",
+      "Squat down as you lean forward, your head being lower than your hips and your weight loaded onto the left leg. This will be your starting position.",
       "Take your left hand up so that it is parallel to the ground, pointing behind you, and explode out when ready."
     ],
     "category": "plyometrics",
@@ -11091,10 +11134,10 @@
   },
   {
     "name": "Linear Acceleration Wall Drill",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -11134,7 +11177,7 @@
       "You will need two boxes or benches spaced a few feet away from each other. Begin by standing on one box facing towards the other platform.",
       "To initiate the movement, gently drop down to the ground between your platforms, allowing the knees and hips to flex.",
       "Reverse the motion by exploding, extending through the hips, knees, and ankles to jump onto the other platform.",
-      "Land softly, asborbing the impact through the legs."
+      "Land softly, absorbing the impact through the legs."
     ],
     "category": "plyometrics",
     "images": [
@@ -11207,7 +11250,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -11305,7 +11348,7 @@
     "name": "Lower Back-SMR",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "lower back"
@@ -11326,7 +11369,7 @@
     "name": "Lower Back Curl",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
@@ -11402,7 +11445,7 @@
     "name": "Lying Bent Leg Groin",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "adductors"
@@ -11550,7 +11593,7 @@
     "name": "Lying Crossover",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "abductors"
@@ -11645,7 +11688,7 @@
     "name": "Lying Glute",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "glutes"
@@ -11670,7 +11713,7 @@
     "name": "Lying Hamstring",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "hamstrings"
@@ -11791,9 +11834,9 @@
   },
   {
     "name": "Lying Prone Quadriceps",
-    "force": null,
+    "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -12143,7 +12186,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "middle back"
     ],
@@ -12217,7 +12260,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -12239,10 +12282,10 @@
   },
   {
     "name": "Moving Claw Series",
-    "force": null,
+    "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -12440,7 +12483,7 @@
     "name": "Neck-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "neck"
@@ -12588,7 +12631,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -12985,7 +13028,7 @@
     "instructions": [
       "Hold a kettlebell in one hand by the handle.",
       "Squat towards the floor, and then reverse the motion, extending the hips, knees, and finally the ankles, to raise the kettlebell overhead.",
-      "After fully extending the body, descend into a lunge position to receive the weights overhead, one leg forward and one leg back. Ensure you drive through with your hips and lock the ketttlebells overhead in one uninterrupted motion.",
+      "After fully extending the body, descend into a lunge position to receive the weights overhead, one leg forward and one leg back. Ensure you drive through with your hips and lock the kettlebells overhead in one uninterrupted motion.",
       "Return to a standing position, holding the weight overhead, and bring the feet together. Lower the weight to return to the starting position."
     ],
     "category": "strength",
@@ -13010,7 +13053,11 @@
       "lower back",
       "shoulders"
     ],
-    "instructions": [],
+    "instructions": [
+      "Stand with feet about shoulder-width apart and place a kettlebell on the floor slightly ahead of you. Hinge at the hips, keep your back neutral, and grasp the handle with one hand.",
+      "Hike the kettlebell back between your legs, then drive through your feet and extend your hips to send it forward. Keep the working arm long and let the bell rise to about chest height without lifting it with your shoulder.",
+      "As the bell falls, hinge at the hips and guide it back between your legs. Repeat with control, then switch hands after the set."
+    ],
     "category": "strength",
     "images": [
       "One-Arm_Kettlebell_Swings/0.jpg",
@@ -13216,7 +13263,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "lats"
     ],
@@ -13425,8 +13472,8 @@
     "name": "One Half Locust",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -13452,7 +13499,7 @@
     "name": "One Handed Hang",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "lats"
@@ -13475,7 +13522,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "glutes"
     ],
@@ -13609,7 +13656,7 @@
     "name": "Overhead Lat",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "lats"
@@ -13618,7 +13665,7 @@
       "triceps"
     ],
     "instructions": [
-      "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your parner should hold your tricep and wrist. This will be your starting position.",
+      "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your partner should hold your tricep and wrist. This will be your starting position.",
       "Attempt to pull your upper arm to your side as your partner prevents you from doing actually doing so.",
       "After 10-20 seconds, relax the arm and allow your partner to further stretch the lat by applying gentle pressure to the tricep. Hold for 10-20 seconds, and then switch sides."
     ],
@@ -13640,7 +13687,7 @@
     ],
     "secondaryMuscles": [],
     "instructions": [
-      "Hold a medine ball with both hands and stand with your feet at shoulder width. This will be your starting position.",
+      "Hold a medicine ball with both hands and stand with your feet at shoulder width. This will be your starting position.",
       "Initiate the countermovement by raising the ball above your head and fully extending your body.",
       "Reverse the motion, slamming the ball into the ground directly in front of you as hard as you can.",
       "Receive the ball with both hands on the bounce and repeat the movement."
@@ -13690,7 +13737,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
     ],
@@ -13715,7 +13762,7 @@
     "name": "Overhead Triceps",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "triceps"
@@ -13724,7 +13771,7 @@
       "lats"
     ],
     "instructions": [
-      "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your parner should hold your elbow and wrist. This will be your starting position.",
+      "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your partner should hold your elbow and wrist. This will be your starting position.",
       "Attempt to extend the arm straight into the air as your partner prevents you from doing actually doing so.",
       "After 10-20 seconds, relax the arm and allow your partner to further stretch the tricep by applying gentle pressure to the wrist. Hold for 10-20 seconds, and then switch sides."
     ],
@@ -13931,7 +13978,7 @@
     "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -13952,7 +13999,7 @@
     "name": "Peroneals-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "calves"
@@ -13973,7 +14020,7 @@
     "name": "Peroneals Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "calves"
@@ -14246,7 +14293,7 @@
     "name": "Posterior Tibialis Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "calves"
@@ -14574,7 +14621,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -14672,7 +14719,7 @@
   },
   {
     "name": "Push-Up Wide",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "body only",
@@ -14790,7 +14837,12 @@
       "quadriceps",
       "triceps"
     ],
-    "instructions": [],
+    "instructions": [
+      "Start with the bar resting across the front of the shoulders and the feet about hip-width apart.",
+      "Keep the torso upright as you bend the knees briefly for a shallow dip.",
+      "Drive upward with the legs, then press the moving bar to straight arms overhead without bending the knees a second time.",
+      "Stabilize the bar overhead before lowering it under control to the shoulders for another repetition."
+    ],
     "category": "olympic weightlifting",
     "images": [
       "Push_Press/0.jpg",
@@ -14908,7 +14960,7 @@
     "name": "Pyramid",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "exercise ball",
     "primaryMuscles": [
       "lower back"
@@ -14931,7 +14983,7 @@
     "name": "Quad Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -14983,7 +15035,7 @@
       "hamstrings"
     ],
     "instructions": [
-      "You will need a box for this exerise.",
+      "You will need a box for this exercise.",
       "Begin facing the box standing 1-2 feet from its edge.",
       "By utilizing your hips, hop onto the box, landing on both legs. Ensure that you land with your legs bent and your feet flat.",
       "Immediately upon landing, fully extend through the entire body and swing your arms overhead to explode off of the box. Use your legs to absorb the impact of landing."
@@ -15079,7 +15131,7 @@
     "name": "Rear Leg Raises",
     "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
@@ -15098,9 +15150,9 @@
   },
   {
     "name": "Recumbent Bike",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -15509,7 +15561,7 @@
     "name": "Reverse Hyperextension",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "machine",
     "primaryMuscles": [
       "hamstrings"
@@ -15612,7 +15664,7 @@
     "name": "Rhomboids-SMR",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "foam roll",
     "primaryMuscles": [
       "middle back"
@@ -15633,7 +15685,7 @@
   },
   {
     "name": "Rickshaw Carry",
-    "force": null,
+    "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
     "equipment": "other",
@@ -15905,9 +15957,9 @@
   },
   {
     "name": "Rope Jumping",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -15954,7 +16006,7 @@
     "name": "Round The World Shoulder Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "shoulders"
@@ -15976,10 +16028,33 @@
     "id": "Round_The_World_Shoulder_Stretch"
   },
   {
-    "name": "Rowing, Stationary",
-    "force": null,
+    "name": "Rowing, On Water",
+    "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
+    "equipment": "other",
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "biceps",
+      "abdominals"
+    ],
+    "instructions": [
+      "Seated in a rowing shell, kayak, or canoe, grip the oar or paddle with both hands. Reach forward with your arms extended and knees bent, then drive through your legs as you pull the oar or paddle through the water.",
+      "Finish the stroke by leaning back slightly and pulling your hands in toward your body, then reverse the motion smoothly to reset for the next stroke.",
+      "Rowing and paddling sports build back, shoulder, and core strength alongside cardiovascular endurance. A 150 lb person will burn over 400 calories rowing or paddling vigorously for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Rowing_On_Water"
+  },
+  {
+    "name": "Rowing, Stationary",
+    "force": "pull",
+    "level": "intermediate",
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -16008,8 +16083,8 @@
     "name": "Runner's Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -16030,9 +16105,9 @@
   },
   {
     "name": "Running, Treadmill",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -16118,7 +16193,7 @@
     "force": "pull",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "traps"
     ],
@@ -16445,8 +16520,8 @@
     "name": "Seated Calf Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -16646,8 +16721,8 @@
     "name": "Seated Floor Hamstring Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -16669,7 +16744,7 @@
     "name": "Seated Front Deltoid",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
@@ -16693,7 +16768,7 @@
     "name": "Seated Glute",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "glutes"
@@ -16742,8 +16817,8 @@
     "name": "Seated Hamstring",
     "force": "static",
     "level": "expert",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -16766,7 +16841,7 @@
     "name": "Seated Hamstring and Calf Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "hamstrings"
@@ -16941,7 +17016,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
     ],
@@ -17110,9 +17185,9 @@
   },
   {
     "name": "Shadow Boxing",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
@@ -17161,8 +17236,8 @@
     "name": "Shoulder Circles",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -17208,8 +17283,8 @@
     "name": "Shoulder Raise",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -17230,8 +17305,8 @@
     "name": "Shoulder Stretch",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -17250,8 +17325,8 @@
     "name": "Side-Lying Floor Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "lats"
     ],
@@ -17271,7 +17346,7 @@
     "name": "Side Bridge",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
@@ -17279,7 +17354,12 @@
     "secondaryMuscles": [
       "shoulders"
     ],
-    "instructions": [],
+    "instructions": [
+      "Lie on one side with the legs extended and the feet stacked or staggered for balance.",
+      "Place the lower forearm on the floor with the elbow beneath the shoulder.",
+      "Lift the hips until the body forms a straight line, then hold without letting the hips sag or the trunk rotate.",
+      "Lower the hips with control and repeat on the other side."
+    ],
     "category": "strength",
     "images": [
       "Side_Bridge/0.jpg",
@@ -17386,7 +17466,7 @@
     "name": "Side Leg Raises",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "body only",
     "primaryMuscles": [
       "adductors"
@@ -17409,7 +17489,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "adductors"
     ],
@@ -17433,7 +17513,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "neck"
     ],
@@ -17454,7 +17534,7 @@
     "force": "push",
     "level": "beginner",
     "mechanic": "compound",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -17511,7 +17591,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -17637,7 +17717,7 @@
     "name": "Single-Cone Sprint Drill",
     "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -17792,7 +17872,7 @@
   },
   {
     "name": "Single Dumbbell Raise",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "isolation",
     "equipment": "dumbbell",
@@ -17804,7 +17884,7 @@
       "traps"
     ],
     "instructions": [
-      "With a wide stance, hold a dumbell with both hands, grasping the head of the dumbbell instead of the handle. Your arms should be extended and hanging at the waist. This will be your starting position.",
+      "With a wide stance, hold a dumbbell with both hands, grasping the head of the dumbbell instead of the handle. Your arms should be extended and hanging at the waist. This will be your starting position.",
       "Raise the weight until it is above shoulder level, keeping your arms extended. Your torso and hips should remain stationary throughout the movement.",
       "Return to the starting position and repeat for the recommended amount of repetitions."
     ],
@@ -17919,8 +17999,8 @@
     "name": "Sit Squats",
     "force": "push",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -17943,9 +18023,9 @@
   },
   {
     "name": "Skating",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -18309,7 +18389,7 @@
   },
   {
     "name": "Smith Machine Decline Press",
-    "force": null,
+    "force": "push",
     "level": "beginner",
     "mechanic": "compound",
     "equipment": "machine",
@@ -18353,7 +18433,7 @@
     "instructions": [
       "Position the bar at knee height and load it to an appropriate weight.",
       "Take a pronated grip on the bar outside of shoulder width and unhook the bar from the machine. Your arms should be fully extended with your head and chest up. Your elbows should be pointed out with your shoulders back and down. Your hips should be back, loading the tension into the hamstrings. This will be your starting position.",
-      "Initate the movement by forcefully extending the hips and knees, accelerating into the bar. Ensure that you keep your arms straight during this part of the motion.",
+      "Initiate the movement by forcefully extending the hips and knees, accelerating into the bar. Ensure that you keep your arms straight during this part of the motion.",
       "Upon full extension, rebend the hips and knees to lower your receiving position.",
       "Allow the arms to flex at this point, rotating the elbows around the bar to receive it on your shoulders.",
       "Extend through the hips and knees to come to a standing position with the bar racked on your shoulders to complete the movement."
@@ -18737,7 +18817,6 @@
     "secondaryMuscles": [
       "forearms",
       "glutes",
-      "hamstrings",
       "lower back",
       "quadriceps",
       "traps"
@@ -18771,10 +18850,10 @@
       "traps"
     ],
     "instructions": [
-      "With a barbell on the floor close to the shins, take a wide snatch grip. Lower your hips with the weight focused on the heels, back straight, head facing forward, chest up, with your shoulders just in front of the bar. This will be your starting position.",
-      "Begin the first pull by driving through the heels, extending your knees. Your back angle should stay the same, and your arms should remain straight. Move the weight with control as you continue to above the knees.",
+      "With a barbell on the floor close to the shins, take a wide snatch grip. Set your feet so you are balanced across each whole foot, brace your trunk, and position your shoulders over the bar with your arms long.",
+      "Begin the first pull by pushing against the floor through the whole foot and extending your knees. Keep the bar close and maintain roughly the same back angle until it passes the knees.",
       "Next comes the second pull, the main source of acceleration for the pull. As the bar approaches the mid-thigh position, begin extending through the hips. In a jumping motion, accelerate by extending the hips, knees, and ankles, using speed to move the bar upward.",
-      "There should be no need to actively pull through the arms to accelerate the weight; at the end of the second pull, the body should be fully extended, leaning slightly back. Full extension should be violent and abrupt, and ensure that you do not prolong the extension for longer than necessary."
+      "Finish the leg and hip drive with your body extending approximately vertically rather than leaning back. Keep the bar close; a slight elbow bend near the top can help maintain that path."
     ],
     "category": "strength",
     "images": [
@@ -19004,7 +19083,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "other",
     "primaryMuscles": [
       "middle back"
     ],
@@ -19167,7 +19246,7 @@
     "instructions": [
       "Position yourself into a staggered stance with the rear foot elevated and front foot forward.",
       "Hold a dumbbell in each hand, letting them hang at the sides. This will be your starting position.",
-      "Begin by descending, flexing your knee and hip to lower your body down. Maintain good posture througout the movement. Keep the front knee in line with the foot as you perform the exercise.",
+      "Begin by descending, flexing your knee and hip to lower your body down. Maintain good posture throughout the movement. Keep the front knee in line with the foot as you perform the exercise.",
       "At the bottom of the movement, drive through the heel to extend the knee and hip to return to the starting position."
     ],
     "category": "strength",
@@ -19178,11 +19257,11 @@
     "id": "Split_Squat_with_Dumbbells"
   },
   {
-    "name": "Split Squats",
+    "name": "Alternating Split Squat Jumps",
     "force": "push",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -19195,7 +19274,7 @@
       "Being in a standing position. Jump into a split leg position, with one leg forward and one leg back, flexing the knees and lowering your hips slightly as you do so.",
       "As you descend, immediately reverse direction, standing back up and jumping, reversing the position of your legs. Repeat 5-10 times on each leg."
     ],
-    "category": "stretching",
+    "category": "plyometrics",
     "images": [
       "Split_Squats/0.jpg",
       "Split_Squats/1.jpg"
@@ -19221,7 +19300,7 @@
     "instructions": [
       "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders.",
       "At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible. In the brief moment the feet are not actively driving against the platform, the athlete's effort to push the bar up will drive them down. The feet should move forcefully to just outside the hips, turned out as necessary. Receive the bar with your body in a full squat and the arms fully extended overhead.",
-      "Keeping the bar aligned over the front of the heels, your head and chest up, drive throught heels of the feet to move to a standing position. Carefully return the weight to floor."
+      "Keeping the bar aligned over the front of the heels, your head and chest up, drive through heels of the feet to move to a standing position. Carefully return the weight to floor."
     ],
     "category": "strength",
     "images": [
@@ -19352,9 +19431,9 @@
   },
   {
     "name": "Stairmaster",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -19860,7 +19939,7 @@
     "name": "Standing Elevated Quad Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "quadriceps"
@@ -19906,8 +19985,8 @@
     "name": "Standing Gastrocnemius Calf Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "other",
     "primaryMuscles": [
       "calves"
     ],
@@ -19930,7 +20009,7 @@
     "name": "Standing Hamstring and Calf Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "isolation",
     "equipment": "other",
     "primaryMuscles": [
       "hamstrings"
@@ -19978,7 +20057,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -20024,8 +20103,8 @@
     "name": "Standing Lateral Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "abdominals"
     ],
@@ -20387,7 +20466,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "lower back"
     ],
@@ -20434,7 +20513,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "calves"
     ],
@@ -20454,8 +20533,8 @@
     "name": "Standing Toe Touches",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -20575,9 +20654,9 @@
   },
   {
     "name": "Step Mill",
-    "force": null,
+    "force": "push",
     "level": "intermediate",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -21195,6 +21274,98 @@
     "id": "Svend_Press"
   },
   {
+    "name": "Swimming, Backstroke",
+    "force": "pull",
+    "level": "intermediate",
+    "mechanic": "compound",
+    "equipment": "other",
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps",
+      "calves"
+    ],
+    "instructions": [
+      "Float on your back with your body horizontal and ears in the water. Alternate arms in a continuous windmill motion, with one arm pulling underwater while the other recovers above the water.",
+      "Kick continuously from the hips with relatively straight legs to maintain balance and propulsion. Keep your hips near the surface and your head still, using peripheral vision to stay on course.",
+      "Backstroke works the back and shoulders while keeping the airway clear for breathing. A 150 lb person will burn about 350 calories swimming backstroke at a moderate pace for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Swimming_Backstroke"
+  },
+  {
+    "name": "Swimming, Breaststroke",
+    "force": "pull",
+    "level": "intermediate",
+    "mechanic": "compound",
+    "equipment": "other",
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "quadriceps",
+      "calves"
+    ],
+    "instructions": [
+      "Begin face down in the water with arms extended in front of you. Sweep both arms out and back in a circular motion while simultaneously drawing your knees up toward your chest.",
+      "Snap your legs out and together in a whip-like kick as your arms glide forward again, then breathe as your head rises above the water during the arm pull. Glide briefly before repeating the cycle.",
+      "Breaststroke is a slower but less exhausting stroke than freestyle. A 150 lb person will burn about 350 calories swimming breaststroke at a moderate pace for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Swimming_Breaststroke"
+  },
+  {
+    "name": "Swimming, Butterfly",
+    "force": "pull",
+    "level": "expert",
+    "mechanic": "compound",
+    "equipment": "other",
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "chest",
+      "shoulders",
+      "abdominals"
+    ],
+    "instructions": [
+      "Begin face down with both arms extended forward. Sweep both arms out and back together in a simultaneous pulling motion while your hips rise and fall in a dolphin-like undulation.",
+      "Kick both legs together in a single whip-like motion, timing two kicks per arm cycle. Lift your head and chest to breathe as your arms recover forward over the water.",
+      "Butterfly is the most demanding swimming stroke, requiring significant upper body and core strength. A 150 lb person will burn over 450 calories swimming butterfly for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Swimming_Butterfly"
+  },
+  {
+    "name": "Swimming, Freestyle",
+    "force": "pull",
+    "level": "intermediate",
+    "mechanic": "compound",
+    "equipment": "other",
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps",
+      "calves"
+    ],
+    "instructions": [
+      "Push off from the wall or shore into a horizontal position, face down in the water. Extend one arm forward while the other pulls back through the water in a continuous windmill motion, rotating your torso with each stroke.",
+      "Kick continuously from the hips with relatively straight legs, and turn your head to the side to breathe every two or three strokes. Keep your body long and streamlined to minimize drag.",
+      "Freestyle is the fastest and most efficient swimming stroke. A 150 lb person will burn around 400 calories swimming freestyle at a moderate pace for 30 minutes."
+    ],
+    "category": "cardio",
+    "images": [],
+    "id": "Swimming_Freestyle"
+  },
+  {
     "name": "T-Bar Row with Handle",
     "force": "pull",
     "level": "beginner",
@@ -21252,8 +21423,8 @@
     "name": "The Straddle",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -21384,7 +21555,7 @@
     "name": "Torso Rotation",
     "force": "pull",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "exercise ball",
     "primaryMuscles": [
       "abdominals"
@@ -21403,10 +21574,10 @@
   },
   {
     "name": "Trail Running/Walking",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "quadriceps"
     ],
@@ -21479,8 +21650,8 @@
     "name": "Tricep Side Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "triceps"
     ],
@@ -21597,7 +21768,7 @@
     "force": "static",
     "level": "beginner",
     "mechanic": "isolation",
-    "equipment": null,
+    "equipment": "body only",
     "primaryMuscles": [
       "triceps"
     ],
@@ -21794,8 +21965,8 @@
     "name": "Upper Back-Leg Grab",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -21818,8 +21989,8 @@
     "name": "Upper Back Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "middle back"
     ],
@@ -21915,8 +22086,8 @@
     "name": "Upward Stretch",
     "force": "static",
     "level": "beginner",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "isolation",
+    "equipment": "body only",
     "primaryMuscles": [
       "shoulders"
     ],
@@ -22009,7 +22180,7 @@
     "instructions": [
       "Allow the dumbbell to hang at arms length between your legs, holding it with both hands. Keep your back straight and your head up.",
       "Swing the dumbbell between your legs, flexing at the hips and bending the knees slightly.",
-      "Powerfully reverse the motion by extending at the hips, knees, and ankles to propel yourself upward, swinging the dumbell over your head.",
+      "Powerfully reverse the motion by extending at the hips, knees, and ankles to propel yourself upward, swinging the dumbbell over your head.",
       "As you land, absorb the impact through your legs and draw the dumbbell to your torso before the next repetition."
     ],
     "category": "plyometrics",
@@ -22021,9 +22192,9 @@
   },
   {
     "name": "Walking, Treadmill",
-    "force": null,
+    "force": "push",
     "level": "beginner",
-    "mechanic": null,
+    "mechanic": "compound",
     "equipment": "machine",
     "primaryMuscles": [
       "quadriceps"
@@ -22192,7 +22363,7 @@
     "instructions": [
       "Attach a weight to a dip belt and secure it around your waist. Grab the pull-up bar with the palms of your hands facing forward. For a medium grip, your hands should be spaced at shoulder width. Both arms should be extended in front of you holding the bar at the chosen grip.",
       "You'll want to bring your torso back about 30 degrees while creating a curvature in your lower back and sticking your chest out. This will be your starting position.",
-      "Now, exhale and pull your torso up until your head is above your hands. Concentrate on squeezing yourshoulder blades back and down as you reach the top contracted position.",
+      "Now, exhale and pull your torso up until your head is above your hands. Concentrate on squeezing your shoulder blades back and down as you reach the top contracted position.",
       "After a brief moment at the top contracted position, inhale and slowly lower your torso back to the starting position with your arms extended and your lats fully stretched."
     ],
     "category": "strength",
@@ -22526,7 +22697,7 @@
     "id": "Wide_Stance_Stiff_Legs"
   },
   {
-    "name": "Wind Sprints",
+    "name": "Alternating Hanging Knee Raises",
     "force": "pull",
     "level": "beginner",
     "mechanic": "compound",
@@ -22537,7 +22708,7 @@
     "secondaryMuscles": [],
     "instructions": [
       "Hang from a pull-up bar using a pronated grip. Your arms and legs should be extended. This will be your starting position.",
-      "Begin by quickly raising one knee as high as you can. Do not swing your body or your legs. 3",
+      "Raise one knee while keeping your trunk steady and avoiding a swing.",
       "Immediately reverse the motion, returning that leg to the starting position. Simultaneously raise the opposite knee as high as possible.",
       "Continue alternating between legs until the set is complete."
     ],
@@ -22552,8 +22723,8 @@
     "name": "Windmills",
     "force": "pull",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "abductors"
     ],
@@ -22578,8 +22749,8 @@
     "name": "World's Greatest Stretch",
     "force": "static",
     "level": "intermediate",
-    "mechanic": null,
-    "equipment": null,
+    "mechanic": "compound",
+    "equipment": "body only",
     "primaryMuscles": [
       "hamstrings"
     ],
@@ -22672,7 +22843,7 @@
   },
   {
     "name": "Yoke Walk",
-    "force": null,
+    "force": "static",
     "level": "intermediate",
     "mechanic": "compound",
     "equipment": "other",

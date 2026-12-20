@@ -2,8 +2,8 @@
   "name": "Dynamic Chest Stretch",
   "force": "pull",
   "level": "beginner",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "isolation",
+  "equipment": "body only",
   "primaryMuscles": [
     "chest"
   ],

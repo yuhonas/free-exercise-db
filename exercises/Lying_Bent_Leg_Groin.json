@@ -2,7 +2,7 @@
   "name": "Lying Bent Leg Groin",
   "force": "static",
   "level": "expert",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "adductors"

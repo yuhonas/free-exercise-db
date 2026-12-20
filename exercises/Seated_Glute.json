@@ -2,7 +2,7 @@
   "name": "Seated Glute",
   "force": "static",
   "level": "expert",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "body only",
   "primaryMuscles": [
     "glutes"

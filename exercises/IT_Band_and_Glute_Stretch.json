@@ -2,7 +2,7 @@
   "name": "IT Band and Glute Stretch",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "abductors"

@@ -2,7 +2,7 @@
   "name": "Standing Elevated Quad Stretch",
   "force": "static",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "quadriceps"

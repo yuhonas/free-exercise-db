@@ -2,7 +2,7 @@
   "name": "Quad Stretch",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "quadriceps"

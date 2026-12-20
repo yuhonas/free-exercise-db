@@ -2,8 +2,8 @@
   "name": "Sit Squats",
   "force": "push",
   "level": "beginner",
-  "mechanic": null,
-  "equipment": null,
+  "mechanic": "compound",
+  "equipment": "body only",
   "primaryMuscles": [
     "quadriceps"
   ],

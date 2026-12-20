@@ -10,9 +10,8 @@
       "type": "string"
     },
     "force": {
-      "type": [ "string", "null" ],
+      "type": "string",
       "enum": [
-        null,
         "static",
         "pull",
         "push"
@@ -27,17 +26,15 @@
       ]
     },
     "mechanic": {
-      "type": [ "string", "null" ],
+      "type": "string",
       "enum": [
         "isolation",
-        "compound",
-        null
+        "compound"
       ]
     },
     "equipment": {
-      "type": [ "string", "null" ],
+      "type": "string",
       "enum": [
-        null,
         "medicine ball",
         "dumbbell",
         "body only",
@@ -54,65 +51,59 @@
     },
     "primaryMuscles": {
       "type": "array",
-      "items": [
-        {
-          "type": "string",
-          "enum": [
-            "abdominals",
-            "abductors",
-            "adductors",
-            "biceps",
-            "calves",
-            "chest",
-            "forearms",
-            "glutes",
-            "hamstrings",
-            "lats",
-            "lower back",
-            "middle back",
-            "neck",
-            "quadriceps",
-            "shoulders",
-            "traps",
-            "triceps"
-          ]
-        }
-      ]
+      "items": {
+        "type": "string",
+        "enum": [
+          "abdominals",
+          "abductors",
+          "adductors",
+          "biceps",
+          "calves",
+          "chest",
+          "forearms",
+          "glutes",
+          "hamstrings",
+          "lats",
+          "lower back",
+          "middle back",
+          "neck",
+          "quadriceps",
+          "shoulders",
+          "traps",
+          "triceps"
+        ]
+      }
     },
     "secondaryMuscles": {
       "type": "array",
-      "items": [
-        {
-          "type": "string",
-          "enum": [
-            "abdominals",
-            "abductors",
-            "adductors",
-            "biceps",
-            "calves",
-            "chest",
-            "forearms",
-            "glutes",
-            "hamstrings",
-            "lats",
-            "lower back",
-            "middle back",
-            "neck",
-            "quadriceps",
-            "shoulders",
-            "traps",
-            "triceps"
-          ]
-        }
-      ]
+      "items": {
+        "type": "string",
+        "enum": [
+          "abdominals",
+          "abductors",
+          "adductors",
+          "biceps",
+          "calves",
+          "chest",
+          "forearms",
+          "glutes",
+          "hamstrings",
+          "lats",
+          "lower back",
+          "middle back",
+          "neck",
+          "quadriceps",
+          "shoulders",
+          "traps",
+          "triceps"
+        ]
+      }
     },
     "instructions": {
       "type": "array",
-      "items": [
-        {
-          "type": "string"
-        }
-      ]
+      "items": {
+        "type": "string"
+      }
     },
     "category": {
       "type": "string",
@@ -128,16 +119,15 @@
     },
     "images": {
       "type": "array",
-      "items": [
-        {
-          "type": "string"
-        }
-      ]
+      "items": {
+        "type": "string"
+      }
     }
   },
   "required": [
     "id",
     "name",
+    "force",
     "level",
     "mechanic",
     "equipment",

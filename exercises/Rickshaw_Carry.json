@@ -1,6 +1,6 @@
 {
   "name": "Rickshaw Carry",
-  "force": null,
+  "force": "static",
   "level": "intermediate",
   "mechanic": "compound",
   "equipment": "other",

@@ -1,6 +1,6 @@
 {
   "name": "Balance Board",
-  "force": null,
+  "force": "static",
   "level": "beginner",
   "mechanic": "compound",
   "equipment": "other",

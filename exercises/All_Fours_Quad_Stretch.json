@@ -2,7 +2,7 @@
   "name": "All Fours Quad Stretch",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "body only",
   "primaryMuscles": [
     "quadriceps"

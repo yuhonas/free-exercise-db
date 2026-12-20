@@ -2,7 +2,7 @@
   "name": "Single-Cone Sprint Drill",
   "force": "push",
   "level": "beginner",
-  "mechanic": null,
+  "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
     "quadriceps"

@@ -1,6 +1,6 @@
 {
   "name": "Internal Rotation with Band",
-  "force": null,
+  "force": "pull",
   "level": "beginner",
   "mechanic": "isolation",
   "equipment": "bands",

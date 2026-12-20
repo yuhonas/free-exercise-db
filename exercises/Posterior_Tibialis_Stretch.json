@@ -2,7 +2,7 @@
   "name": "Posterior Tibialis Stretch",
   "force": "static",
   "level": "intermediate",
-  "mechanic": null,
+  "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
     "calves"
