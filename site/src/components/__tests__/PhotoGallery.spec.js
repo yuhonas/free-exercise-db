@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest'
 
 import { mount } from '@vue/test-utils'
 import PhotoGallery from '../PhotoGallery.vue'
+import placeholderUrl from '@/assets/placeholder.svg'
 
 describe('PhotoGallery', () => {
   it('when passed an array of photos it should render properly', () => {
@@ -24,7 +25,7 @@ describe('PhotoGallery', () => {
     })
 
     const img = wrapper.find('img')
-    expect(img.attributes('src')).toContain('placeholder.svg')
+    expect(img.attributes('src')).toBe(placeholderUrl)
     expect(img.attributes('alt')).toBe('No image available')
   })
 })

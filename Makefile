@@ -32,7 +32,7 @@ dist/exercises.nd.json: $(sources)
 		#
 	  # https://konbert.com/blog/import-json-into-postgres-using-copy
 		# https://www.postgresql.org/docs/current/sql-copy.html
-		jq -s '.[]' $^ > $@
+		jq -c '.' $^ > $@
 dist/exercises.csv: dist/exercises.json
 		# output to csv format
 		# requires in2csv which is part of
